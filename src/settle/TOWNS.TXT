@@ -1,0 +1,1858 @@
+DEFINT A-T
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET J = 1
+LET C01B = 1
+TYPE T115
+    F0 AS STRING * 20
+    F20 AS INTEGER
+    F22 AS INTEGER
+    F24 AS INTEGER
+    F26 AS INTEGER
+    F28 AS STRING * 10
+    F38 AS INTEGER
+    F40 AS INTEGER
+    F42 AS INTEGER
+    F44 AS LONG
+    F48 AS INTEGER
+    F50 AS _
+INTEGER
+    F52 AS INTEGER
+    F54 AS INTEGER
+    F56 AS INTEGER
+    F58 AS LONG
+    F62 AS LONG
+    F66 AS LONG
+    F70 AS STRING * 2
+    F72 AS INTEGER
+    F74 AS INTEGER
+    F76 AS LONG
+    F80 AS LONG
+    F84 AS STRING * 17
+    F101 AS _
+STRING * 10
+    F111 AS INTEGER
+    F113 AS INTEGER
+END TYPE
+TYPE T370
+    F0 AS STRING * 50
+    F50 AS STRING * 50
+    F100 AS STRING * 100
+    F200 AS STRING * 50
+    F250 AS STRING * 30
+    F280 AS STRING * 30
+    F310 AS STRING * 2
+    F312 AS INTEGER
+    F314 AS STRING * 2
+    F316 AS STRING * _
+20
+    F336 AS INTEGER
+    F338 AS INTEGER
+    F340 AS STRING * 1
+    F341 AS STRING * 2
+    F343 AS STRING * 1
+    F344 AS INTEGER
+    F346 AS INTEGER
+    F348 AS STRING * 20
+    F368 AS INTEGER
+END TYPE
+TYPE T932
+    F0 AS STRING * 30
+    F30 AS LONG
+    F34 AS LONG
+    F38 AS LONG
+    F42 AS LONG
+    F46 AS LONG
+    F50 AS LONG
+    F54 AS LONG
+    F58 AS INTEGER
+    F60 AS INTEGER
+    F62 AS INTEGER
+    F64 AS INTEGER
+    F66 AS INTEGER
+   _
+ F68 AS INTEGER
+    F70 AS STRING * 2
+    F72 AS INTEGER
+    F74 AS INTEGER
+    F76 AS STRING * 10
+    F86 AS INTEGER
+    F88 AS LONG
+    F92 AS INTEGER
+    F94 AS INTEGER
+    F96 AS INTEGER
+    F98 AS INTEGER
+    F100 AS INTEGER
+    F102 AS _
+INTEGER
+    F104 AS LONG
+    F108 AS INTEGER
+    F110 AS INTEGER
+    F112 AS INTEGER
+    F114 AS INTEGER
+    F116 AS INTEGER
+    F118 AS INTEGER
+    F120 AS INTEGER
+    F122 AS INTEGER
+    F124 AS LONG
+    F128 AS STRING * 6
+    F134 AS _
+INTEGER
+    F136 AS LONG
+    F140 AS LONG
+    F144 AS STRING * 2
+    F146 AS INTEGER
+    F148 AS STRING * 4
+    F152 AS INTEGER
+    F154 AS INTEGER
+    F156 AS LONG
+    F160 AS INTEGER
+    F162 AS INTEGER
+    F164 AS INTEGER
+    F166 AS _
+INTEGER
+    F168 AS STRING * 24
+    F192 AS INTEGER
+    F194 AS INTEGER
+    F196 AS INTEGER
+    F198 AS INTEGER
+    F200 AS STRING * 17
+    F217 AS INTEGER
+    F219 AS INTEGER
+    F221 AS INTEGER
+    F223 AS INTEGER
+    F225 AS INTEGER
+    _
+F227 AS INTEGER
+    F229 AS INTEGER
+    F231 AS INTEGER
+    F233 AS STRING * 2
+    F235 AS LONG
+    F239 AS INTEGER
+    F241 AS STRING * 8
+    F249 AS STRING * 17
+    F266 AS INTEGER
+    F268 AS INTEGER
+    F270 AS INTEGER
+    F272 AS _
+INTEGER
+    F274 AS INTEGER
+    F276 AS INTEGER
+    F278 AS INTEGER
+    F280 AS INTEGER
+    F282 AS STRING * 2
+    F284 AS LONG
+    F288 AS INTEGER
+    F290 AS STRING * 8
+    F298 AS STRING * 17
+    F315 AS INTEGER
+    F317 AS INTEGER
+    _
+F319 AS INTEGER
+    F321 AS INTEGER
+    F323 AS INTEGER
+    F325 AS INTEGER
+    F327 AS INTEGER
+    F329 AS INTEGER
+    F331 AS STRING * 2
+    F333 AS LONG
+    F337 AS INTEGER
+    F339 AS STRING * 8
+    F347 AS STRING * 17
+    F364 AS _
+INTEGER
+    F366 AS INTEGER
+    F368 AS INTEGER
+    F370 AS INTEGER
+    F372 AS INTEGER
+    F374 AS INTEGER
+    F376 AS INTEGER
+    F378 AS INTEGER
+    F380 AS STRING * 2
+    F382 AS LONG
+    F386 AS INTEGER
+    F388 AS STRING * 8
+    F396 _
+AS INTEGER
+    F398 AS LONG
+    F402 AS INTEGER
+    F404 AS LONG
+    F408 AS INTEGER
+    F410 AS LONG
+    F414 AS INTEGER
+    F416 AS LONG
+    F420 AS INTEGER
+    F422 AS LONG
+    F426 AS INTEGER
+    F428 AS LONG
+    F432 AS STRING * 500
+END _
+TYPE
+DECLARE SUB Diplomatic (Id)
+DECLARE SUB CastleInfo (Id AS T115)
+DECLARE SUB ChurchMenu ()
+DECLARE SUB LoadMissns (No$, Id)
+DECLARE SUB FlagDesign (No AS T115, Id)
+DECLARE SUB RouletteGm ()
+DECLARE FUNCTION ReadTileId (No, Id)
+DECLARE SUB PatrolMenu (No AS T115, Id)
+DECLARE SUB SetRelatns (No, Id)
+DECLARE SUB ShowAttack ()
+DECLARE SUB BountyMenu ()
+DECLARE SUB ShowCfgSet ()
+DECLARE SUB TownStoreM (Arg$, No, Id)
+DECLARE SUB PickItemUi ()
+DECLARE SUB AdjustInvQt (Arg$, No, Id)
+DECLARE SUB FormatDateS ()
+DECLARE SUB DelaySecond (Id!)
+DECLARE FUNCTION CalcExpNeed (Id)
+DECLARE FUNCTION FindCharIdx ()
+DECLARE SUB SendColorTx (Idx$, Arg!, No, Id)
+DECLARE SUB ReadKeyMenu ()
+DECLARE SUB ReadLineStr (No, Id$)
+DECLARE SUB LoadDungeon (No, Id)
+DECLARE SUB DrawAnsiBox ()
+DECLARE SUB PausePrompt ()
+DECLARE SUB ShowGoldAmt ()
+DECLARE FUNCTION PickYesNoCh ()
+DECLARE SUB LoadPlayers ()
+DECLARE FUNCTION CalcStatCrc (Id$)
+DECLARE SUB LoadCharRec (No$, Id)
+DECLARE SUB SaveCharRec (Idx$, Arg, No, Id)
+DECLARE FUNCTION MinIntValue (Id!)
+DECLARE SUB RunCombat (Idx, Arg, No, Id$)
+DECLARE SUB TownVisit (Id)
+DECLARE SUB NetRankLst ()
+DECLARE SUB BattleSimM ()
+DECLARE SUB BuildMenuM (No AS T115, Id)
+DECLARE SUB NameCastle (No AS T115, Id)
+DECLARE SUB GiveAwayUi (Arg AS T115, No, Id$)
+DECLARE SUB CastleGarr ()
+DECLARE SUB JoustArena ()
+DECLARE SUB GuardTypes (No AS T115, Id)
+DECLARE SUB TavernMenu (Num$, Row, Col, Idx, Arg, No$, Id AS T115)
+DECLARE SUB GuardRates (No AS T115, Id)
+DECLARE SUB CastleList ()
+DECLARE FUNCTION IbbsStat% (No, Id)
+DECLARE SUB ClearScr ()
+DECLARE SUB MenuItem (Id$)
+DECLARE SUB LogDeath (Arg$, No$, Id)
+DECLARE SUB PickUser (Num, Row$, Col, Idx, Arg, No, Id)
+DECLARE SUB LoadTown (Col$, Idx, Arg, No, Id)
+DECLARE SUB ShowFlag (Id)
+DECLARE SUB SyncCast (Col, Idx, Arg, No, Id AS T115)
+DECLARE SUB SetNodeS (Arg, No$, Id$)
+DECLARE SUB ViewHelp ()
+DECLARE FUNCTION PadZeroS$ (Id$)
+DECLARE FUNCTION RegHashS$ (Id$)
+DECLARE SUB ShowHdrS (Id$)
+DECLARE FUNCTION CheckTil% (Arg, No, Id)
+DECLARE FUNCTION CalcDays& ()
+DECLARE FUNCTION ReadStat% (No, Id)
+DECLARE SUB NoFundsM ()
+DECLARE SUB ViewNews (No, Id)
+DECLARE SUB PostNetM (Col$(), Idx$, Arg, No$, Id)
+DECLARE SUB PostNote (Idx$(), Arg, No, Id$)
+DECLARE SUB AreaNote (Col$, Idx, Arg, No$, Id)
+DECLARE SUB WriteLog (No$, Id$)
+DECLARE SUB SendGold (Idx$, Arg$, No&, Id)
+DECLARE SUB SendBeep (Id$)
+DECLARE SUB ViewFile (Idx$, Arg$, No, Id)
+DECLARE SUB NewsMenu (Id$)
+DECLARE FUNCTION SumUnits& ()
+DECLARE SUB CharStat ()
+DECLARE SUB SendArmy (Col&, Idx&, Arg&, No&, Id)
+DECLARE SUB ShowActv ()
+DECLARE SUB WaitTick (Idx$, Arg, No, Id)
+DECLARE SUB SendNotice (Arg$, No, Id$)
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQ = 1
+COMMON SHARED C00A AS T370, C01A$(), C01B AS T932, C05A AS T932, C09A$(), C09B, C09C, C09D!(), C09E$
+COMMON SHARED C09F, C09G$, C09H AS STRING * 79, C09I() AS STRING * 20, C0AA$(), C0AB$, C0AC$, C0AD$()
+COMMON SHARED C0AE() AS STRING * 3, C0AF$, C0AG$, C0AH$, PAD0AA AS STRING * 96, C0AI() AS STRING * 1
+COMMON SHARED C0BA() AS STRING * 2, PAD0BA AS STRING * 4, C0BB$(), C0BC$, C0BD() AS STRING * 80, C0BE$
+COMMON SHARED PAD0BB AS STRING * 4, C0BC6$, C0BCA$, C0BCE$, C0BD2() AS STRING * 20, C0C00$, C0C04$, C0C08$
+COMMON SHARED C0C0C$, C0C10$, C0C14$, C0C18$, C0C1C() AS STRING * 1, C0C4A() AS STRING * 16, C0C78(), C0CA6()
+COMMON SHARED C0CD4$, C0CD8$, C0CDC$, C0CE0$(), C0D0E$(), PAD0DA AS STRING * 2, C0D3E, C0D40, C0D42()
+COMMON SHARED C0D70, C0D72, PAD0DB AS STRING * 2, C0D76, C0D78, C0D7A, PAD0DC AS STRING * 2, C0D7E()
+COMMON SHARED C0DAC, PAD0DD AS STRING * 2, C0DB0(), C0DDE, PAD0DE AS STRING * 2, C0DE2, C0DE4(), C0E12
+COMMON SHARED PAD0EA AS STRING * 2, C0E16, C0E18, C0E1A, C0E1C, C0E1E, C0E20, PAD0EB AS STRING * 2
+COMMON SHARED C0E24(), C0E52(), C0E80(), C0EAE$(), C0EDC(), C0F0A(), C0F38&(), C0F66(), C0F94(), C0FC2()
+COMMON SHARED C0FF0(), C101E, C1020, C1022, C1024, C1026, C1028, C102A(), C1058(), C1086, PAD10A AS STRING * 2
+COMMON SHARED C108A, C108C, C108E, C1090, C1092, C1094, C1096!(), C10C4, C10C6(), C10F4, PAD10B AS STRING * 2
+COMMON SHARED C10F8, C10FA!, C10FE!, C1102!, C1106, C1108!, C110C, C110E, C1110, C1112, C1114, C1116
+COMMON SHARED C1118, C111A, C111C, C111E, C1120!, PAD11A AS STRING * 4, C1128!, C112C&
+
+SUB TownVisit (Id)
+IV20$ = "Which"
+HV24H$ = "Free! (as deemed by the ruler)"
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQQQQQQQ = 1
+LET JQQQQQQQQQQQQQQQQQQQQQQ = 1
+DIM GV1C$(20), V28, V2C&, V30&, PADFFA AS STRING * 16, V44&, V48&, V4C&, PADFFB AS STRING * 8, V7C AS STRING * 40, VF0 AS T115, PADFEA AS STRING * 116
+CALL LoadDungeon(C1112, C1118)
+GOTO 921
+125 IF ReadTileId(C1112, C1118) = 60 THEN
+  CALL SyncCast(IV168XXXXXX, IV16AXXXXXX, C1112, C1118, VF0)
+  IF IV168XXXXXX = 0 THEN
+    CALL SendColorTx("Castle not found", 0, 0, 0)
+    CALL DelaySecond(6)
+    Id = 0
+    EXIT SUB
+  END IF
+  IV17EXXXXXX$ = VF0.F0
+  IV17EXXXXXX$ = RTRIM$(IV17EXXXXXX$)
+  C09B = IV16AXXXXXX
+  V7C = ""
+ELSE
+  OPEN C0C0C$ + "towns.abr" FOR BINARY SHARED AS #2
+  IV180XXXXX = 0
+  IV168XXXXXX = 0
+  DO WHILE IV180XXXXX <= 98 AND IV168XXXXXX = 0
+    IV180XXXXX = IV180XXXXX + 1
+    V7C = INPUT$(42, #2)
+    IV182XXXXX = VAL(MID$(V7C, 35, 3))
+    IV184XXXXX = VAL(MID$(V7C, 38, 3))
+    IF IV182XXXXX = C1112 AND IV184XXXXX = C1118 THEN
+      IV186XXXXX = ASC(MID$(V7C, 33, 1))
+      IV188XXXXX = ASC(MID$(V7C, 34, 1))
+      IV18A = ASC(MID$(V7C, 32, 1))
+      IV168XXXXXX = 1
+    END IF
+  LOOP
+  IF IV168XXXXXX = 0 THEN
+    CALL SendColorTx("Town not found", 0, 0, 0)
+    CALL DelaySecond(6)
+    END
+  END IF
+  IV17EXXXXXX$ = LEFT$(V7C, 20)
+  C09B = 0
+  VF0.F24 = 0
+  VF0.F56 = 0
+  C110E = 0
+  CLOSE #2
+END IF
+RETURN
+921 GOSUB 125
+IV17EXXXXXX$ = RTRIM$(IV17EXXXXXX$)
+CALL LoadPlayers
+CALL DrawAnsiBox
+IV1A0XXXXX = 0
+IV1A2XXXXX = 50
+IV1A4XXXXX = 0
+SELECT CASE ReadTileId(C1112, C1118)
+CASE 17
+  IV1A6XXXXX = 4
+CASE 16
+  IV1A6XXXXX = 2
+  IV17EXXXXXX$ = "City of " + IV17EXXXXXX$
+CASE 15
+  IV1A6XXXXX = 3
+  IV17EXXXXXX$ = "Town of " + IV17EXXXXXX$
+CASE 60
+  IV1A6XXXXX = 1
+  IV17EXXXXXX$ = C0AD$(VF0.F52) + " " + IV17EXXXXXX$
+CASE ELSE
+  IV1A6XXXXX = 3
+END SELECT
+BV1AEXXXXX$ = "Entering " + IV17EXXXXXX$
+IV1B0XXXXXA = 15
+IF C0C18$ <> C0BCE$ AND IV1A6XXXXX = 1 THEN
+  IF C108E <> VF0.F24 AND C110E = 0 AND C09B <= 99 AND C09B >= 0 OR C110E > 0 AND VF0.F56 > 0 AND VF0.F56 <= 99 AND VF0.F113 > 0 AND VF0.F113 <= 99 THEN
+    BV1AEXXXXX$ = "~11" + RTRIM$(C0BCA$) + " ~10has visited"
+    IF C110E = 0 THEN
+      CALL WriteLog(BV1AEXXXXX$, "playdng\castle" + LTRIM$(STR$(C09B)))
+    ELSE
+      CALL SendNotice(BV1AEXXXXX$, VF0.F56, "playdng\castle" + LTRIM$(STR$(VF0.F113)) + ".log")
+    END IF
+  END IF
+END IF
+1560 IF C110E = 0 AND VF0.F24 > 0 AND VF0.F24 <= C1026 THEN
+  C0C18$ = LEFT$(C0BD2(VF0.F24), 17)
+ELSE
+  C0C18$ = VF0.F84
+END IF
+C0C18$ = RTRIM$(C0C18$)
+IF CalcStatCrc(C0C18$) = 0 AND VF0.F24 > 0 AND C110E = 0 THEN C0C18$ = C0BCE$
+IF C0C18$ = C0BCE$ OR IV1A6XXXXX <> 1 THEN
+  IV1B8XXXXX = 10
+ELSE
+  IV1B8XXXXX = 20
+  IF C108E = VF0.F24 AND C110E = 0 OR ReadStat%(VF0.F24, C108E) = 4 OR VF0.F56 = VAL(C0AC$) AND VF0.F84 = C0BCA$ THEN IV1B8XXXXX = 5
+  C0BC6$ = C0C18$ + SPACE$(17 - LEN(C0C18$))
+  C05A.F30 = 0
+END IF
+IF IV1A6XXXXX = 4 THEN
+  IV1A2XXXXX = 6
+  GOSUB 22259
+  Id = 0
+ELSE
+  IF IV1C2XXXXX = 0 THEN
+    CALL ViewNews(0, C108E)
+    IV1C2XXXXX = 1
+    IF IV1B8XXXXX = 5 OR ReadStat%(VF0.F24, C108E) >= 3 AND C110E = 0 OR C110E > 0 AND IbbsStat%(C110E, 0) >= 3 THEN GOSUB 21062
+  END IF
+  IV1CCXXXXX = C09B
+  CALL ShowFlag((IV1CCXXXXX))
+  IF IV1A6XXXXX > 1 THEN
+    CALL SendColorTx("* Welcome to the " + IV17EXXXXXX$ + " *", 15.4, 1, 1)
+  ELSE
+    CALL SendColorTx(UCASE$(IV17EXXXXXX$) + SPACE$(30 - LEN(IV17EXXXXXX$)), 15.4, 1, 1)
+    CV1F0X$ = "                              "
+    CALL SendColorTx(CV1F0X$, 15.4, 2, 1)
+    DV200X$ = C0C18$ + SPACE$(19 - LEN(C0C18$))
+    CALL SendColorTx("Ruled by " + DV200X$ + "  ", 15.4, 0, 0)
+    IF VF0.F56 >= 0 AND VF0.F56 <= 99 AND C1020 = 1 THEN
+      IV1B0XXXXXA = VF0.F56
+      IF IV1B0XXXXXA = 0 THEN IV1B0XXXXXA = VAL(C0AC$)
+      BV1AEXXXXX$ = C0AA$(IV1B0XXXXXA)
+      IF BV1AEXXXXX$ <> "" THEN
+        IF LEN(BV1AEXXXXX$) > 30 THEN BV1AEXXXXX$ = LEFT$(BV1AEXXXXX$, 30)
+        BV1AEXXXXX$ = BV1AEXXXXX$ + SPACE$(30 - LEN(BV1AEXXXXX$))
+        CALL SendColorTx(BV1AEXXXXX$, 15.4, 0, 0)
+      END IF
+    END IF
+    V20CXXXXXXXXXXXXXXXXXXXXXXXXXX& = VF0.F58 + VF0.F62 + VF0.F66
+    IV20EXXXXXXXXXXXXXXXXXXXXXXXXX = 0
+    IF IV1B8XXXXX <> 5 AND IV1B8XXXXX <> 10 THEN
+      BV1AEXXXXX$ = C0BD2(IV210XXXXXXXXXXXXXXXXXXXXXXXXX)
+      CALL WaitTick(BV1AEXXXXX$, IV182XXXXX, IV184XXXXX, IV212XXXXXXXXXXXXXXXXXXXXXXXXX)
+      IF IV182XXXXX = C1112 AND IV184XXXXX = C1118 THEN IV20EXXXXXXXXXXXXXXXXXXXXXXXXX = C05A.F217
+    END IF
+    BV1AEXXXXX$ = STR$(V20CXXXXXXXXXXXXXXXXXXXXXXXXXX&)
+    CALL SendColorTx(CV1F0X$, 15.4, 0, 0)
+    CALL SendColorTx("Guarded By" + BV1AEXXXXX$ + " Men" + SPACE$(16 - LEN(BV1AEXXXXX$)), 15.4, 0, 0)
+    CALL CastleInfo(VF0)
+  END IF
+  IV1A0XXXXX = 0
+  V22EXXXXXXXXXXXXXXXXXXXXXXXXXX& = SumUnits&
+  IV230XXXXXXXXXXXXXXXXXXXXXXXXX = 3
+  IF IV1A6XXXXX = 1 THEN IV230XXXXXXXXXXXXXXXXXXXXXXXXX = 8
+  CALL SendColorTx("Options", 11.1, IV230XXXXXXXXXXXXXXXXXXXXXXXXX, 1)
+  CALL SendColorTx("", 0, 0, 0)
+  IF C0CDC$ = "SUNSET" OR C110C < 1 THEN
+    BV1AEXXXXX$ = "Inn"
+    CALL MenuItem((BV1AEXXXXX$))
+  ELSE
+    IF IV1A6XXXXX = 2 THEN
+      CALL MenuItem("Army Supplies")
+      CALL MenuItem("Bank")
+      CALL MenuItem("Church")
+    END IF
+    IF IV1A6XXXXX = 2 OR IV1A6XXXXX = 3 THEN CALL MenuItem("Gamble")
+    IF IV1A6XXXXX <> 1 OR VF0.F52 >= 1 THEN
+      BV1AEXXXXX$ = "Healing, Curing & Potions"
+      CALL MenuItem((BV1AEXXXXX$))
+    END IF
+    CALL MenuItem("Inn")
+    CALL MenuItem("Jousts & Duels")
+    CALL MenuItem("Library")
+    IF (IV186XXXXX AND 3) > 0 THEN CALL MenuItem("Marine equipment")
+    IF IV1A6XXXXX = 1 THEN CALL MenuItem("Ruler commands")
+    IF IV1A6XXXXX <> 1 OR VF0.F52 >= 2 THEN CALL MenuItem("Store")
+    IF IV1A6XXXXX = 2 THEN CALL MenuItem("Travel")
+    CALL MenuItem("View stats")
+    IF IV1A6XXXXX = 2 THEN CALL MenuItem("Wizard's Portal")
+    IF IV1A6XXXXX <> 1 OR VF0.F52 > 1 THEN CALL MenuItem("Ye Old Tavern")
+  END IF
+  CALL MenuItem("X Enter the Wilderness")
+  IF 1 < C0E24(1) THEN CALL MenuItem("* Suicide")
+  IF C0E52(2) > 0 OR C0E52(3) > 0 OR C0E52(4) > 0 THEN CALL MenuItem("+ Drop character from thy party")
+  CALL SendColorTx("", 0, 0, 0)
+  CALL SendColorTx("Which (?=Help);", 15, 0, 0)
+  CALL ReadKeyMenu
+  IF C0CDC$ <> "SUNSET" AND C110C > 0 THEN
+    IF C09E$ = "V" THEN CALL CharStat
+    IF C09E$ = "C" AND IV1A6XXXXX = 2 THEN CALL ChurchMenu
+    IF (C0E52(2) > 0 OR C0E52(3) > 0 OR C0E52(4) > 0) AND C09E$ = "+" THEN
+      GOSUB L9FCBXXXXXXXXXXXXXXXXXXXXXXXXXR
+      GOTO 1560
+    END IF
+    IF C09E$ = "S" AND (IV1A6XXXXX <> 1 OR VF0.F52 >= 2) THEN
+      CALL TownStoreM(IV17EXXXXXX$, IV1A6XXXXX, IV186XXXXX)
+      GOTO 1560
+    END IF
+    IF C09E$ = "R" AND IV1A6XXXXX = 1 THEN
+      GOSUB 9350
+      GOTO 1560
+    END IF
+    IF C09E$ = "G" AND (IV1A6XXXXX = 2 OR IV1A6XXXXX = 3) THEN
+      CALL RouletteGm
+      GOTO 1560
+    END IF
+    IF C09E$ = "J" THEN
+      IV2AEXXXXXXXXXXXXXXXXXXXXXXXXXD = 0
+      DO WHILE IV2AEXXXXXXXXXXXXXXXXXXXXXXXXXD = 0
+        CALL ShowHdrS("Jousts and Duels")
+        CALL MenuItem("Duel with another adventurer")
+        CALL MenuItem("Joust another adventurer")
+        IF C1020 = 1 THEN CALL MenuItem("Network List")
+        CALL SendColorTx("", 0, 0, 0)
+        CALL SendColorTx("Which;", 10, 0, 0)
+        CALL ReadKeyMenu
+        IF C09E$ = "N" AND C1020 = 1 THEN
+          CALL NetRankLst
+          C09E$ = ""
+        END IF
+        IF C09E$ = "D" THEN
+          DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "?"
+          CALL ShowHdrS("The Duel")
+          IF C01B.F152 >= C00A.F368 THEN
+            CALL SendColorTx("Thou cannot participate in any more duels today.", 12, 0, 0)
+            CALL PausePrompt
+          ELSE
+            DO WHILE DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "?"
+              CALL SendColorTx("Enter opponent's name;", 10, 0, 0)
+              CALL PickUser(IV20EXXXXXXXXXXXXXXXXXXXXXXXXX, DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$, IV2A, IV2B, IV3A, 0, 3)
+            LOOP
+            IF IV20EXXXXXXXXXXXXXXXXXXXXXXXXX > 0 THEN
+              IV30E = 0
+              IF IV20EXXXXXXXXXXXXXXXXXXXXXXXXX + 4 < C0E24(1) THEN
+                CALL SendColorTx("Thy opponent is too weak...", 12, 0, 0)
+                IV30E = 1
+                CALL PausePrompt
+              ELSE
+                OPEN C0C0C$ + "\playdng\joust." + LTRIM$(STR$(C108E)) FOR BINARY SHARED AS #2
+                CLOSE #2
+                OPEN C0C0C$ + "\playdng\joust." + LTRIM$(STR$(C108E)) FOR INPUT SHARED AS #2
+                DO WHILE NOT EOF(2) AND IV30E = 0
+                  LINE INPUT #2, BV1AEXXXXX$
+                  IF LEN(BV1AEXXXXX$) > 1 THEN
+                    CV1F0X$ = LEFT$(BV1AEXXXXX$, 1)
+                    BV1AEXXXXX$ = RTRIM$(UCASE$(RIGHT$(BV1AEXXXXX$, LEN(BV1AEXXXXX$) - 1)))
+                  ELSE
+                    CV1F0X$ = ""
+                  END IF
+                  IF CV1F0X$ = "d" AND UCASE$(RTRIM$(DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$)) = BV1AEXXXXX$ THEN
+                    CALL SendColorTx("Thy opponent is weary...", 12, 0, 0)
+                    CALL PausePrompt
+                    IV30E = 1
+                  END IF
+                LOOP
+                CLOSE #2
+              END IF
+              IF IV30E = 0 THEN
+                C0BC6$ = DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$
+                OPEN C0C0C$ + "\playdng\joust." + LTRIM$(STR$(C108E)) FOR APPEND LOCK READ WRITE AS #2
+                PRINT #2, "d"; DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$
+                CLOSE #2
+                CALL RunCombat(10, IV2B, IV3A, STR$(IV2A))
+              END IF
+            END IF
+          END IF
+        ELSEIF C09E$ = "J" THEN
+          CALL JoustArena
+        ELSE
+          IV2AEXXXXXXXXXXXXXXXXXXXXXXXXXD = 1
+        END IF
+      LOOP
+      GOTO 1560
+    END IF
+    IF C09E$ = "L" THEN
+      GOSUB L69A3XY
+      GOTO 1560
+    END IF
+    IF C09E$ = "T" AND IV1A6XXXXX = 2 THEN
+      CALL ShowHdrS("Inter-City Travel")
+      IF CalcDays& + C01B.F50 > 0 THEN
+        CALL SendColorTx("Thou cannot travel with an army or catapults.", 28, 0, 0)
+        CALL PausePrompt
+        GOTO 1560
+      END IF
+      CALL SendColorTx("Checking destinations...", 11, 0, 0)
+      CALL SendColorTx("", 0, 0, 0)
+      OPEN C0C0C$ + "towns.abr" FOR BINARY SHARED AS #22
+      IV180XXXXX = 0
+      IV168XXXXXX = 0
+      DO WHILE IV180XXXXX <= 98 AND IV168XXXXXX < 26
+        IV180XXXXX = IV180XXXXX + 1
+        V7C = INPUT$(42, #22)
+        IV182XXXXX = VAL(MID$(V7C, 35, 3))
+        IV184XXXXX = VAL(MID$(V7C, 38, 3))
+        IA$ = RTRIM$(LEFT$(V7C, 20))
+        IF MID$(V7C, 33, 1) <> "D" AND ASC(IA$) > 60 THEN
+          CALL LoadDungeon(IV182XXXXX, IV184XXXXX)
+          IF ReadTileId(IV182XXXXX, IV184XXXXX) = 16 AND (C1112 <> IV182XXXXX OR C1118 <> IV184XXXXX) THEN
+            IV168XXXXXX = IV168XXXXXX + 1
+            CALL MenuItem(CHR$(IV168XXXXXX + 64) + " " + IA$)
+          END IF
+        END IF
+      LOOP
+      CLOSE #22
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Select destination city;", 15, 0, 0)
+      CALL ReadKeyMenu
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Preparing transport...", 11, 0, 0)
+      IF ASC(C09E$) > 64 THEN
+        OPEN C0C0C$ + "towns.abr" FOR BINARY SHARED AS #22
+        IV180XXXXX = 0
+        IV168XXXXXX = 0
+        DO WHILE IV180XXXXX <= 98 AND ASC(C09E$) - 64 > IV168XXXXXX
+          IV180XXXXX = IV180XXXXX + 1
+          V7C = INPUT$(42, #22)
+          IV182XXXXX = VAL(MID$(V7C, 35, 3))
+          IV184XXXXX = VAL(MID$(V7C, 38, 3))
+          IA$ = RTRIM$(LEFT$(V7C, 20))
+          IF MID$(V7C, 33, 1) <> "D" AND ASC(IA$) > 60 THEN
+            CALL LoadDungeon(IV182XXXXX, IV184XXXXX)
+            IF ReadTileId(IV182XXXXX, IV184XXXXX) = 16 AND (C1112 <> IV182XXXXX OR C1118 <> IV184XXXXX) THEN IV168XXXXXX = IV168XXXXXX + 1
+          END IF
+        LOOP
+        CLOSE #22
+        IF ASC(C09E$) - 64 = IV168XXXXXX THEN
+          CALL SendColorTx("", 0, 0, 0)
+          CALL SendColorTx("Travel to " + IA$ + " will cost 1000 gold", 14, 0, 0)
+          CALL SendColorTx("Art thou ready to go (y/N);", 11, 0, 0)
+          CALL ReadKeyMenu
+          IF C09E$ = "Y" THEN
+            IF C01B.F30 >= 1000 THEN
+              C01B.F30 = C01B.F30 - 1000
+              C1112 = IV182XXXXX
+              C1118 = IV184XXXXX
+              CALL SendColorTx("Let's move 'em out...", 28, 0, 0)
+              CALL PausePrompt
+              GOTO 921
+            END IF
+            CALL SendColorTx("Insufficient Funds", 28, 0, 0)
+            CALL PausePrompt
+          END IF
+        END IF
+      END IF
+      CALL LoadDungeon(C1112, C1118)
+      GOTO 1560
+    END IF
+    IF C09E$ = "Y" AND (IV1A6XXXXX <> 1 OR VF0.F52 > 1) THEN
+      GOSUB LA743XXXXXXXXX
+      CALL TavernMenu(IV17EXXXXXX$, IV1A6XXXXX, IV188XXXXX, IV18A, IV186XXXXX, EV3D0$, VF0)
+      GOTO 1560
+    END IF
+    IF C09E$ = "B" AND IV1A6XXXXX = 2 THEN GOTO 14120
+    IF C09E$ = "M" AND (IV186XXXXX AND 3) > 0 THEN GOTO 11536
+    IF C09E$ = "H" AND (IV1A6XXXXX <> 1 OR VF0.F52 >= 1) THEN
+      GOSUB L4399XXXXXXXXL
+      GOTO 1560
+    END IF
+    IF C09E$ = "V" THEN
+      CALL CharStat
+      GOTO 1560
+    END IF
+    IF C09E$ = "W" AND IV1A6XXXXX = 2 THEN
+      GOSUB L832CXXXXXXXXL
+      GOTO 1560
+    END IF
+    IF C09E$ = "A" AND IV1A6XXXXX = 2 THEN
+      GOSUB L97C8XXXXXXXXY
+      GOTO 1560
+    END IF
+  END IF
+  IF C09E$ = "X" THEN
+    Id = 0
+  ELSE
+    IF C09E$ = "I" THEN
+      FV3D8XXXXXXXXI$ = IV17EXXXXXX$
+      V22EXXXXXXXXXXXXXXXXXXXXXXXXXX& = SumUnits&
+      GOSUB L5726XXXXXXXXX
+      GOTO 1560
+    END IF
+    IF 1 < C0E24(1) AND C09E$ = "*" THEN GOTO L2BEEXXXXXXXXX
+    IF C09E$ = "?" THEN
+      CALL ClearScr
+      CALL ViewFile(C0C0C$ + "ab2.txt", "SETTLEMENTS", 12, 0)
+      CALL PausePrompt
+    END IF
+    GOTO 1560
+9350     CALL ShowFlag((C09B))
+    CALL CastleInfo(VF0)
+    CALL SendColorTx("* RULER COMMANDS *", 15.4, 1, 1)
+    CALL SendColorTx("", 0, 0, 0)
+    IF IV1B8XXXXX = 5 THEN
+      CALL MenuItem("Battle Advisor")
+      CALL MenuItem("Constructions")
+      CALL MenuItem("Defending Army")
+      IF C110E = 0 THEN CALL MenuItem("Event Log")
+      CALL MenuItem("Flag Design")
+      IF VF0.F52 >= 2 AND C110E = 0 THEN CALL MenuItem("Henchman")
+    END IF
+    IF IV1B8XXXXX = 5 THEN CALL MenuItem("Name of " + C0AD$(VF0.F52))
+    IF IV1B8XXXXX = 5 THEN
+      IF VF0.F74 > 0 THEN CALL MenuItem("Patrol Centre")
+      CALL MenuItem("Treasury")
+    ELSE
+      CALL MenuItem("Steal From Treasury")
+    END IF
+    CALL MenuItem("View Stats")
+    CALL MenuItem("Where's thy castle?")
+    CALL MenuItem("X Exit Castle Commands")
+    IF IV1B8XXXXX = 5 THEN CALL MenuItem("* Give Away Fortress")
+    CALL MenuItem("? Help")
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("Which;", 15, 0, 0)
+    CALL ReadKeyMenu
+    IF C09E$ = "X" THEN RETURN
+    IF C09E$ = "V" THEN
+      CALL CharStat
+      GOTO 9350
+    END IF
+    IF IV1B8XXXXX = 5 THEN
+      IF C09E$ = "D" THEN
+        IF C110E = 0 OR C1020 = 0 THEN
+          IV456XXXXXXXXX = 0
+          V44& = VF0.F58
+          V48& = VF0.F62
+          V4C& = VF0.F66
+          CALL SendArmy(V44&, V48&, V4C&, VF0.F76, IV456XXXXXXXXX)
+          VF0.F58 = V44&
+          VF0.F62 = V48&
+          VF0.F66 = V4C&
+          OPEN C0C0C$ + "castles2.abr" FOR RANDOM SHARED AS #2
+          PUT #2, IV16AXXXXXX, VF0
+          CLOSE #2
+          CALL DrawAnsiBox
+        END IF
+        GOTO 9350
+      END IF
+      IF C09E$ = "B" THEN
+        CALL BattleSimM
+        GOTO 9350
+      END IF
+      IF C09E$ = "C" THEN
+        CALL BuildMenuM(VF0, IV16AXXXXXX)
+        GOTO 9350
+      END IF
+      IF C09E$ = "T" THEN
+        CALL GuardRates(VF0, IV16AXXXXXX)
+        GOTO 9350
+      END IF
+      IF C09E$ = "E" AND C110E = 0 THEN
+        CALL NewsMenu("playdng\castle" + LTRIM$(STR$(C09B)))
+        GOTO 9350
+      END IF
+      IF C09E$ = "F" THEN
+        CALL FlagDesign(VF0, IV16AXXXXXX)
+        GOTO 9350
+      END IF
+      IF C110E = 0 AND C09E$ = "H" AND VF0.F52 >= 2 THEN
+        CALL CastleGarr
+        GOTO 9350
+      END IF
+      IF VF0.F74 > 0 AND C09E$ = "P" THEN
+        CALL PatrolMenu(VF0, IV16AXXXXXX)
+        GOTO 9350
+      END IF
+      IF C09E$ = "N" THEN
+        CALL NameCastle(VF0, IV16AXXXXXX)
+        GOTO 921
+      END IF
+      IF C09E$ = "*" THEN
+        CALL GiveAwayUi(VF0, IV16AXXXXXX, IV17EXXXXXX$)
+        GOTO 921
+      END IF
+    ELSEIF C09E$ = "S" THEN
+      CALL GuardTypes(VF0, IV16AXXXXXX)
+      IF C110C <= 0 THEN RETURN
+      GOTO 9350
+    END IF
+    IF C09E$ = "W" THEN
+      CALL CastleList
+      GOTO 9350
+    END IF
+    IF C09E$ = "?" THEN
+      CALL ClearScr
+      CALL ViewFile(C0C0C$ + "ab2.txt", "CASTLE COMMANDS", 12, 0)
+      CALL PausePrompt
+    END IF
+    GOTO 9350
+    L2BEEXXXXXXXXX:
+    CALL ClearScr
+    CALL SendColorTx("Does thou really wish to commit suicide (y/N);", 15, 1, 1)
+    CALL ReadKeyMenu
+    IF C09E$ <> "Y" THEN GOTO 1560
+    CALL ClearScr
+    CALL SendColorTx("Lightning Strikes Thy Party!  1000 HP damage....", 28, 1, 1)
+    IV1B8XXXXX = 1
+    C0BE$ = "Suicide"
+    C0E24(1) = 1
+    CALL DelaySecond(4)
+    CALL LogDeath(C0BCA$, "suicide", 0)
+    END
+11536     DO
+      CALL ShowHdrS(IV17EXXXXXX$ + " Shipyards")
+      IV49AXXXXXXXXX = 0
+      IF C00A.F250 = PadZeroS$(C0C14$) AND C00A.F280 = RegHashS$(C0C14$) THEN IV49AXXXXXXXXX = 1
+      IF IV49AXXXXXXXXX = 0 THEN
+        CALL SendColorTx("Shipyards are available for registered systems only.", 28, 0, 0)
+        CALL PausePrompt
+        GOTO 1560
+      END IF
+      CALL SendColorTx("What may I interest thee in -", 15, 3, 1)
+      CALL SendColorTx("", 0, 0, 0)
+      IF (IV186XXXXX AND 2) = 2 THEN CALL MenuItem("Sextant   - 2000 gp")
+      IF (IV186XXXXX AND 1) = 1 THEN
+        CALL MenuItem("Ketch   : No army, weak hull   - 10000 gp")
+        CALL MenuItem("Frigate : Army ok, strong hull - 50000 gp")
+      END IF
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx(IV20$ + ";", 15, 0, 0)
+      CALL ReadKeyMenu
+      IF (C09E$ = "F" OR C09E$ = "K") AND (IV186XXXXX AND 1) = 1 THEN GOTO 1570
+      IF C09E$ = "S" AND (IV186XXXXX AND 2) = 2 THEN GOTO L3312XXXXXXXXX
+      GOTO 1560
+1570
+      V30& = 50000
+      IF C09E$ = "K" THEN V30& = 10000
+      IF C01B.F30 < V30& THEN EXIT DO
+      IV4EAXXXXXXXXX = 0
+      IV4ECXXXXXXXXX = C1112 - 1
+      IV4EEXXXXXXXXX = C1118
+      IV1B0XXXXXA = ReadTileId(IV4ECXXXXXXXXX, IV4EEXXXXXXXXX)
+      IF IV1B0XXXXXA = 4 THEN IV4EAXXXXXXXXX = 1
+      IF IV4EAXXXXXXXXX = 0 THEN
+        IV4ECXXXXXXXXX = C1112 + 1
+        IV4EEXXXXXXXXX = C1118
+        IV1B0XXXXXA = ReadTileId(IV4ECXXXXXXXXX, IV4EEXXXXXXXXX)
+        IF IV1B0XXXXXA = 4 THEN IV4EAXXXXXXXXX = 1
+      END IF
+      IF IV4EAXXXXXXXXX = 0 THEN
+        IV4ECXXXXXXXXX = C1112
+        IV4EEXXXXXXXXX = C1118 - 1
+        IV1B0XXXXXA = ReadTileId(IV4ECXXXXXXXXX, IV4EEXXXXXXXXX)
+        IF IV1B0XXXXXA = 4 THEN IV4EAXXXXXXXXX = 1
+      END IF
+      IF IV4EAXXXXXXXXX = 0 THEN
+        IV4ECXXXXXXXXX = C1112
+        IV4EEXXXXXXXXX = C1118 + 1
+        IV1B0XXXXXA = ReadTileId(IV4ECXXXXXXXXX, IV4EEXXXXXXXXX)
+        IF IV1B0XXXXXA = 4 THEN IV4EAXXXXXXXXX = 1
+      END IF
+      IF IV4EAXXXXXXXXX = 1 THEN
+        C01B.F62 = IV4ECXXXXXXXXX
+        C01B.F64 = IV4EEXXXXXXXXX
+        C01B.F122 = 0
+        IF C09E$ = "K" THEN C01B.F122 = 1
+        C01B.F30 = C01B.F30 - V30&
+        CALL SendColorTx("", 0, 0, 0)
+        CALL SendColorTx("Thy vessel will be moored when thou leave....", 15, 0, 0)
+        CALL LoadDungeon(C1112, C1118)
+      ELSE
+        CALL SendColorTx("", 0, 0, 0)
+        CALL SendColorTx("No water to moor thy vessel!", 12, 0, 0)
+      END IF
+      CALL PausePrompt
+      GOTO 1560
+      L3312XXXXXXXXX:
+      IF C01B.F30 < 2000 THEN EXIT DO
+      CALL SendColorTx("", 0, 0, 0)
+      IF (C01B.F94 AND 1) <> 0 THEN
+        CALL SendColorTx("Thou already has a sextant!", 28, 0, 0)
+      ELSE
+        C01B.F94 = C01B.F94 OR 1
+        C01B.F30 = C01B.F30 - 2000
+        CALL SendColorTx("May it help thee navigate the perilous seas", 13, 0, 0)
+      END IF
+      CALL PausePrompt
+    LOOP
+    CALL NoFundsM
+    GOTO 1560
+    L3442XXXXXXXX:
+    IV1B0XXXXXA = (C0E12 - 1) ^ 2 * 100
+    CALL ShowHdrS("Arrowbank Personal Loans")
+    IF -IV1B0XXXXXA > C01B.F34 THEN
+      CALL SendColorTx("Thou art overdrawn....", 12, 3, 1)
+      CALL DelaySecond(3)
+    ELSE
+      IF C01B.F34 < 0 THEN IV1B0XXXXXA = C01B.F34 + IV1B0XXXXXA
+      CALL SendColorTx("Thou may borrow up to" + STR$(IV1B0XXXXXA) + EV56CXXXXXXXXD$, 11, 3, 1)
+      CALL SendColorTx("Do not let thy debt exceed 50000 gold - be warned!", 10, 5, 1)
+      CALL SendColorTx("How much to borrow;", 15, 7, 1)
+      CALL ReadLineStr(10, "")
+      C1128! = VAL(C09E$)
+      IF C1128! >= 1 THEN
+        IF IV1B0XXXXXA < C1128! THEN
+          CALL SendColorTx("Thou cannot borrow that amount!", 28, 9, 1)
+          CALL PausePrompt
+          GOTO L3442XXXXXXXX
+        END IF
+        C01B.F34 = C01B.F34 - C1128!
+        C01B.F30 = C01B.F30 + C1128!
+        GOTO L3A27XXXXXXXX
+      END IF
+    END IF
+14120     CALL ShowHdrS("The Bank of Arrowbridge")
+    CALL MenuItem("Current balance")
+    CALL MenuItem("Deposit")
+    CALL MenuItem("Loans")
+    CALL MenuItem("Withdraw")
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("Which;", 15, 0, 0)
+    CALL ReadKeyMenu
+    IF C09E$ = "C" THEN
+      GOSUB L3AC6XXXXXXXX
+      CALL PausePrompt
+      GOTO 14120
+    END IF
+    IF C09E$ = "W" THEN GOTO L38A0XXXXXXXX
+    IF C09E$ = "D" THEN GOTO L3BB6XXXXXXXX
+    IF C09E$ = "L" THEN GOTO L3442XXXXXXXX
+    GOTO 1560
+    L38A0XXXXXXXX:
+    GOSUB L3AC6XXXXXXXX
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("How much to Withdraw;", 15, 0, 0)
+    CALL ReadLineStr(10, "")
+    C1128! = VAL(C09E$)
+    IF C1128! >= 0 THEN
+      IF C1128! = 0 THEN GOTO 14120
+      IF C1128! > C01B.F34 THEN
+        CALL NoFundsM
+        GOTO 14120
+      END IF
+      C01B.F30 = C01B.F30 + C1128!
+      C01B.F34 = C01B.F34 - C1128!
+      L3A27XXXXXXXX:
+      CALL SendColorTx("", 0, 0, 0)
+      CALL DrawAnsiBox
+      CALL SendColorTx("Transaction Complete!", 14, 0, 0)
+      CALL PausePrompt
+      GOTO 14120
+      L3AC6XXXXXXXX:
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Current Arrowbank balance :;", 7, 0, 0)
+      CALL SendColorTx(STR$(C01B.F34) + " gold", 14, 0, 0)
+      RETURN
+      L3BB6XXXXXXXX:
+      IV622XXXXXXXX = 0
+      DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "?"
+      CALL ShowHdrS("Deposits")
+      DO WHILE DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "?"
+        CALL SendColorTx("Enter Account name [cr=" + C0EAE$(1) + "];", 10, 0, 0)
+        CALL PickUser(IV20EXXXXXXXXXXXXXXXXXXXXXXXXX, DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$, IV2A, IV2B, IV3A, 1, 1)
+      LOOP
+      C09E$ = DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$
+      IF C09E$ = "" THEN C09E$ = C0EAE$(1)
+      IF LEN(C09E$) > 17 THEN C09E$ = LEFT$(C09E$, 17)
+      C09E$ = C09E$ + SPACE$(17 - LEN(C09E$))
+      IF LCASE$(C09E$) = LCASE$(C0BCA$) THEN
+        V2C& = C01B.F34
+      ELSE
+        IV636XXXXXXXXXXXXXXXXXXXX = CalcStatCrc(C09E$)
+        IF IV636XXXXXXXXXXXXXXXXXXXX > 0 OR IV2A > 0 THEN GOTO L3D84XXXXXXXXXXXXXXXXXXXX
+        GOTO 14120
+        L3D84XXXXXXXXXXXXXXXXXXXX:
+        IF C01B.F34 < 0 THEN
+          CALL SendColorTx("No transfers for overdrawn customers.", 12, 0, 0)
+          CALL PausePrompt
+          GOTO 14120
+        END IF
+        IV622XXXXXXXX = 1
+        C0BC6$ = C09E$
+        IF IV2A <> 0 THEN GOTO L3E94XXXXXXXXXXXXXXXXXXXX
+        CALL LoadCharRec(C0BC6$, IV210XXXXXXXXXXXXXXXXXXXXXXXXX)
+        V2C& = C05A.F34
+        CALL WaitTick(C0BD2(IV210XXXXXXXXXXXXXXXXXXXXXXXXX), IV182XXXXX, IV184XXXXX, IV1B0XXXXXA)
+        GOTO L3E9EXXXXXXXXXXXXXXXXXXX
+        L3E94XXXXXXXXXXXXXXXXXXXX:
+        V2C& = 0
+      END IF
+      L3E9EXXXXXXXXXXXXXXXXXXX:
+      CALL ShowGoldAmt
+      CALL SendColorTx("How much to deposit;", 15, 0, 0)
+      CALL ReadLineStr(10, "")
+      C1128! = VAL(C09E$)
+      IF C1128! >= 0 THEN
+        IF C1128! = 0 THEN GOTO 14120
+        IF C1128! > C01B.F30 THEN
+          CALL NoFundsM
+          GOTO 14120
+        END IF
+        V2C& = V2C& + C1128!
+        IF V2C& > 1000000 THEN
+          CALL SendColorTx("Declined: Balance exceeds 1 million gold", 28, 0, 0)
+          CALL PausePrompt
+          GOTO 14120
+        END IF
+        CALL SendColorTx("", 0, 0, 0)
+        CALL SendColorTx("Processing....;", 29, 0, 0)
+        C01B.F30 = C01B.F30 - C1128!
+        IF IV2A = 0 THEN
+          IF IV622XXXXXXXX = 0 THEN
+            C01B.F34 = V2C&
+            GOTO L3A27XXXXXXXX
+          END IF
+          C05A.F34 = V2C&
+          C05A.F192 = CalcExpNeed(1)
+          CALL AreaNote("~11" + RTRIM$(C0BCA$) + "~07 has deposited~14" + STR$(C1128!) + " gold into thy account", IV210XXXXXXXXXXXXXXXXXXXXXXXXX, 14, IV17EXXXXXX$ + " Bank Manager", 0)
+          CALL SaveCharRec(DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$, IV182XXXXX, IV184XXXXX, 0)
+        ELSE
+          V2C& = C1128!
+          CALL SendGold(DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$, RTRIM$(C0BCA$), V2C&, IV2A)
+        END IF
+        GOTO L3A27XXXXXXXX
+      END IF
+    END IF
+    CALL ClearScr
+    CALL SendColorTx("Trying to cheat the system, eh?", 12, 1, 1)
+    CALL DelaySecond(1)
+    CALL SendColorTx("Thou hast been arrested by the local guards.", 12, 3, 1)
+    CALL DelaySecond(1)
+    CALL SendColorTx("Thou will spend the night outside!", 12, 5, 1)
+    CALL DelaySecond(2)
+    C01B.F30 = C01B.F30 - MinIntValue(1000) - 200
+    IF C01B.F30 < 0 THEN C01B.F30 = 0
+    C110C = 0
+    Id = 0
+    EXIT SUB
+    L4399XXXXXXXXL:
+    CALL ShowFlag((C09B))
+    CALL SendColorTx(IV17EXXXXXX$ + " Healer", 15.4, 1, 1)
+    CALL SendColorTx("", 0, 0, 0)
+    CALL MenuItem("Cure Poison and Disease")
+    CALL MenuItem("Heal Wounds")
+    CALL MenuItem("Potions")
+    IF C1020 = 1 THEN CALL MenuItem("Send Black Cloud")
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("Which;", 13, 0, 0)
+    CALL ReadKeyMenu
+    IF C09E$ = "C" THEN
+      GOSUB L5392XXXXXXXXXXXXXXXXXXX
+      GOTO L4399XXXXXXXXL
+    END IF
+    IF C09E$ = "H" THEN
+      GOSUB L4C60XXXXXXXXXXXXXXXXXXX
+      GOTO L4399XXXXXXXXL
+    END IF
+    IF C09E$ = "P" THEN
+      GOSUB L49AEXXXXXXXXXXXXXXXXXXX
+      GOTO L4399XXXXXXXXL
+    END IF
+    IF C09E$ = "S" AND C1020 = 1 THEN
+      GOSUB L45E6XXXXXXXXXXXXXXXXXXX
+      GOTO L4399XXXXXXXXL
+    END IF
+    RETURN
+    L45E6XXXXXXXXXXXXXXXXXXX:
+    CALL ShowHdrS("The Black Cloud")
+    CALL SendColorTx("The Black Cloud will increase the level of all monsters on another system", 11, 0, 0)
+    CALL SendColorTx("for 5 days.  It will cost thee 40000 gp to send.", 11, 0, 0)
+    CALL SendColorTx("", 0, 0, 0)
+    CALL ShowGoldAmt
+    IF C01B.F30 < 40000 THEN
+      CALL SendColorTx("Thou does not have that much!", 12, 0, 0)
+      CALL PausePrompt
+      RETURN
+    END IF
+    CALL PausePrompt
+    CALL ShowHdrS("Choose Destination System")
+    CALL SetRelatns(IV746XXXXXXXXXXXXXXXXXXX, 0)
+    IF IV746XXXXXXXXXXXXXXXXXXX = 0 THEN RETURN
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("Send Black Cloud to " + C0AA$(IV746XXXXXXXXXXXXXXXXXXX) + " (y/N);", 10, 0, 0)
+    CALL ReadKeyMenu
+    IF C09E$ <> "Y" THEN RETURN
+    C01B.F30 = C01B.F30 - 40000
+    OPEN C0C0C$ + "spell.net" FOR APPEND LOCK READ WRITE AS #6
+    PRINT #6, "ALL"
+    PRINT #6, C0BCA$
+    PRINT #6, 1
+    PRINT #6, IV746XXXXXXXXXXXXXXXXXXX
+    CLOSE #6
+    CALL SendColorTx("The Black Cloud has been sent!", 28, 0, 0)
+    CALL WriteLog("~11" + RTRIM$(C0BCA$) + " ~07has sent a ~24Black Cloud~07 to ~13" + C0AA$(IV746XXXXXXXXXXXXXXXXXXX), "daily")
+    CALL DrawAnsiBox
+    CALL PausePrompt
+    RETURN
+    L49AEXXXXXXXXXXXXXXXXXXX:
+    CALL ShowHdrS(IV17EXXXXXX$ + " Potions")
+    CALL ShowGoldAmt
+    CALL SendColorTx("Healing potions will cost thee 100 gold each.", 10, 0, 0)
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("How many would thou like;", 11, 0, 0)
+    CALL ReadLineStr(10, "")
+    C1128! = VAL(C09E$)
+    IF C1128! < 1 THEN RETURN
+    IF 100 * C1128! > C01B.F30 THEN
+      CALL NoFundsM
+      RETURN
+    END IF
+    CALL AdjustInvQt(C01B.F432, 101, C1128! * 1)
+    C01B.F30 = C01B.F30 - 100 * C1128!
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("DONE!", 15, 0, 0)
+    CALL PausePrompt
+    RETURN
+    L4C60XXXXXXXXXXXXXXXXXXX:
+    CALL ShowHdrS("Healing")
+    IF 1 > C0E52(2) AND 1 > C0E52(3) AND 1 > C0E52(4) THEN
+      IV7C6XXXXXXXXXXXXXXX = 1
+    ELSE
+      IV7C6XXXXXXXXXXXXXXX = PickYesNoCh
+    END IF
+    IF 1 > C0E52(IV7C6XXXXXXXXXXXXXXX) THEN
+      CALL SendColorTx("", 0, 0, 0)
+      IF IV7C6XXXXXXXXXXXXXXX = 0 THEN
+        CALL SendColorTx("Invalid selection", 28, 0, 0)
+      ELSE
+        CALL SendColorTx("Thou cannot heal a dead player", 28, 0, 0)
+      END IF
+      CALL PausePrompt
+    ELSE
+      CALL ShowGoldAmt
+      IV802XXXXXXXXXXXXXXX = CheckTil%(C0E24(IV7C6XXXXXXXXXXXXXXX), C0F0A(IV7C6XXXXXXXXXXXXXXX), C0EDC(IV7C6XXXXXXXXXXXXXXX))
+      IV1B0XXXXXA = 1
+      CALL SendColorTx("Maximum hp :" + STR$(IV802XXXXXXXXXXXXXXX), 7, 0, 0)
+      CALL SendColorTx("Current hp :" + STR$(C0E52(IV7C6XXXXXXXXXXXXXXX)), 12, 0, 0)
+      CALL SendColorTx("Cost/hp    :" + STR$(IV1B0XXXXXA), 11, 0, 0)
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("How many to heal (A=Heal All);", 10, 0, 0)
+      CALL ReadLineStr(4, "")
+      C1128! = VAL(C09E$)
+      IF UCASE$(C09E$) = "A" THEN C1128! = IV802XXXXXXXXXXXXXXX - C0E52(IV7C6XXXXXXXXXXXXXXX)
+      IF C1128! < 1 THEN RETURN
+      IF C01B.F30 < IV1B0XXXXXA * C1128! THEN
+        CALL NoFundsM
+      ELSE
+        C0E52(IV7C6XXXXXXXXXXXXXXX) = C0E52(IV7C6XXXXXXXXXXXXXXX) + C1128!
+        IF C0E52(IV7C6XXXXXXXXXXXXXXX) > IV802XXXXXXXXXXXXXXX THEN C0E52(IV7C6XXXXXXXXXXXXXXX) = IV802XXXXXXXXXXXXXXX
+        C01B.F30 = C01B.F30 - IV1B0XXXXXA * C1128!
+        CALL SendColorTx("", 0, 0, 0)
+        CALL SendColorTx("Done!", 29, 0, 0)
+        CALL PausePrompt
+      END IF
+    END IF
+    RETURN
+    L5246XXXXXXXXXXXXXXX:
+21062     CALL ShowHdrS("Free Healing")
+    CALL SendColorTx("Thy party has been fully healed and cured.", 11, 0, 0)
+    CALL PausePrompt
+    FOR IV636XXXXXXXXXXXXXXXXXXXX = 1 TO 4
+      IF C0E52(IV636XXXXXXXXXXXXXXXXXXXX) > 0 THEN
+        C0E52(IV636XXXXXXXXXXXXXXXXXXXX) = CheckTil%(C0E24(IV636XXXXXXXXXXXXXXXXXXXX), C0F0A(IV636XXXXXXXXXXXXXXXXXXXX), 0)
+        C0EDC(IV636XXXXXXXXXXXXXXXXXXXX) = C0EDC(IV636XXXXXXXXXXXXXXXXXXXX) AND 246
+      END IF
+    NEXT
+    RETURN
+    L5392XXXXXXXXXXXXXXXXXXX:
+    CALL ShowHdrS("Cure Poison and Disease")
+    CALL SendColorTx("Curing will remove all poisons and disease from thy body.", 11, 3, 1)
+    IF 1 > C0E52(2) AND 1 > C0E52(3) AND 1 > C0E52(4) THEN
+      IV7C6XXXXXXXXXXXXXXX = 1
+    ELSE
+      IV7C6XXXXXXXXXXXXXXX = PickYesNoCh
+    END IF
+    IF IV7C6XXXXXXXXXXXXXXX < 1 OR IV7C6XXXXXXXXXXXXXXX > 4 THEN RETURN
+    CALL SendColorTx("", 0, 0, 0)
+    IF 1 > C0E52(IV7C6XXXXXXXXXXXXXXX) THEN
+      CALL SendColorTx("Thou cannot cure a dead player", 28, 0, 0)
+    ELSE
+      CALL ShowGoldAmt
+      IF (C0EDC(IV7C6XXXXXXXXXXXXXXX) AND 9) = 0 THEN
+        CALL SendColorTx("That player is not poisoned or diseased", 11, 0, 0)
+      ELSE
+        V30& = C0E24(IV7C6XXXXXXXXXXXXXXX) * 10
+        CALL SendColorTx("That will cost" + STR$(V30&) + " to cure, (Y/n);", 13, 0, 0)
+        CALL ReadKeyMenu
+        IF C09E$ <> "N" THEN
+          IF C01B.F30 < V30& THEN
+            CALL NoFundsM
+          ELSE
+            C0EDC(IV7C6XXXXXXXXXXXXXXX) = C0EDC(IV7C6XXXXXXXXXXXXXXX) AND 246
+            C01B.F30 = C01B.F30 - V30&
+            CALL SendColorTx("Done!", 10, 0, 0)
+          END IF
+        END IF
+      END IF
+    END IF
+    CALL PausePrompt
+    RETURN
+22259     V22EXXXXXXXXXXXXXXXXXXXXXXXXXX& = INT(SumUnits& * .6000000238418579#)
+    L5726XXXXXXXXX:
+    CALL ShowFlag((C09B))
+    CALL SendColorTx("Welcome to " + IV17EXXXXXX$, 15, 1, 1)
+    CALL SendColorTx("", 0, 0, 0)
+    CALL ShowGoldAmt
+    IF RTRIM$(C0BCA$) = C0C18$ OR ReadStat%(VF0.F24, C108E) >= 3 AND C110E = 0 OR C110E > 0 AND IbbsStat%(C110E, 0) >= 3 THEN V22EXXXXXXXXXXXXXXXXXXXXXXXXXX& = 0
+    IF V22EXXXXXXXXXXXXXXXXXXXXXXXXXX& >= 0 AND (ReadStat%(VF0.F24, C108E) > 0 AND C110E = 0 OR C110E > 0 AND IbbsStat%(C110E, 0) > 0) THEN
+      CALL SendColorTx("Accomodation cost:", 15, 5, 1)
+      CALL SendColorTx("", 0, 0, 0)
+      IF V22EXXXXXXXXXXXXXXXXXXXXXXXXXX& = 0 THEN
+        BV1AEXXXXX$ = "Free"
+      ELSE
+        BV1AEXXXXX$ = STR$(V22EXXXXXXXXXXXXXXXXXXXXXXXXXX&)
+      END IF
+      CALL MenuItem("Compact room   ;")
+      CALL SendColorTx(BV1AEXXXXX$, 13, 0, 0)
+      IF V22EXXXXXXXXXXXXXXXXXXXXXXXXXX& > 0 THEN BV1AEXXXXX$ = STR$(V22EXXXXXXXXXXXXXXXXXXXXXXXXXX& * 10)
+      CALL MenuItem("Secure room    ;")
+      CALL SendColorTx(BV1AEXXXXX$, 13, 0, 0)
+    ELSE
+      CALL SendColorTx("Thou art not welcome to stay here!", 28, 5, 1)
+      CALL PausePrompt
+      RETURN
+    END IF
+    CALL SendColorTx("", 0, 0, 0)
+    CALL MenuItem("Bribe the Inn Keeper")
+    CALL MenuItem("List of Visitors")
+    CALL MenuItem("View stats")
+    IF IV1A6XXXXX = 4 THEN CALL MenuItem("Ye Old Tavern")
+    CALL MenuItem("? Help")
+    CALL MenuItem("X Exit")
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("Which;", 0, 0, 0)
+    CALL ReadKeyMenu
+    IF C09E$ = "B" THEN
+      GOSUB L6372XXXXXXXXXXXXXXX
+      GOTO L5726XXXXXXXXX
+    END IF
+    IF C09E$ = "L" THEN GOTO L6050XXXXXXXXXXXXXXX
+    IF C09E$ = "X" THEN RETURN
+    IF C09E$ = "C" OR C09E$ = "S" THEN GOTO L5E08XXXXXXXXXXXXXXX
+    IF IV1A6XXXXX = 4 AND C09E$ = "Y" THEN
+      GOSUB LA743XXXXXXXXX
+      CALL TavernMenu(IV17EXXXXXX$, IV1A6XXXXX, IV188XXXXX, IV18A, IV186XXXXX, EV3D0$, VF0)
+      GOTO L5726XXXXXXXXX
+    END IF
+    IF C09E$ = "V" THEN
+      CALL CharStat
+      GOTO L5726XXXXXXXXX
+    END IF
+    IF C09E$ = "?" THEN
+      CALL ClearScr
+      CALL ViewFile(C0C0C$ + "ab2.txt", "[I]nn", 10, 0)
+      CALL PausePrompt
+      GOTO L5726XXXXXXXXX
+    END IF
+    GOTO L5726XXXXXXXXX
+    L5E08XXXXXXXXXXXXXXX:
+    IF CalcDays& > 0 THEN
+      CALL SendColorTx("Thou must leave thy army outside before thou can sleep", 28, 0, 0)
+      CALL PausePrompt
+      RETURN
+    END IF
+    GOSUB L5F60XXXXXXXXXXXXXXX
+    V30& = V22EXXXXXXXXXXXXXXXXXXXXXXXXXX&
+    IF C09E$ = "S" THEN V30& = V30& * 10
+    IF V30& > C01B.F30 THEN
+      CALL NoFundsM
+      RETURN
+    END IF
+    CALL ClearScr
+    CALL SendColorTx("Thou comfortably drift off.", 0, 0, 0)
+    C01B.F30 = C01B.F30 - V30&
+    IF C09E$ = "S" THEN
+      C01B.F96 = 100
+    ELSE
+      C01B.F96 = 0
+    END IF
+    Id = 99
+    EXIT SUB
+    L5F60XXXXXXXXXXXXXXX:
+    IV986XXXXXXXXXXXXXXX = 0
+    CALL ClearScr
+    CALL SendColorTx("Searching for a room....;", 0, 0, 0)
+    CALL DelaySecond(2)
+    FOR IV636XXXXXXXXXXXXXXXXXXXX = 1 TO C1026
+      BV1AEXXXXX$ = C0BD2(IV636XXXXXXXXXXXXXXXXXXXX)
+      CALL WaitTick(BV1AEXXXXX$, IV182XXXXX, IV184XXXXX, IV212XXXXXXXXXXXXXXXXXXXXXXXXX)
+      IF IV182XXXXX = C1112 AND IV184XXXXX = C1118 AND LEFT$(BV1AEXXXXX$, 17) <> C0BCA$ THEN IV986XXXXXXXXXXXXXXX = IV986XXXXXXXXXXXXXXX + 1
+    NEXT
+    CALL SendColorTx("", 0, 0, 0)
+    RETURN
+    L6050XXXXXXXXXXXXXXX:
+    IV9ACXXXXXXXXXXXXXXX = 0
+    CALL ShowHdrS("Visitors : " + FV3D8XXXXXXXXI$)
+    FOR IV636XXXXXXXXXXXXXXXXXXXX = 1 TO C1026
+      BV1AEXXXXX$ = C0BD2(IV636XXXXXXXXXXXXXXXXXXXX)
+      CALL WaitTick(BV1AEXXXXX$, IV182XXXXX, IV184XXXXX, IV212XXXXXXXXXXXXXXXXXXXXXXXXX)
+      BV1AEXXXXX$ = LEFT$(BV1AEXXXXX$, 17)
+      IF IV182XXXXX = C1112 AND IV184XXXXX = C1118 AND BV1AEXXXXX$ <> C0BCA$ AND LEFT$(BV1AEXXXXX$, 1) <> "#" THEN
+        IV9B6XXXXXXXXXXXXXXG = 0
+        FOR IV986XXXXXXXXXXXXXXX = 0 TO C0E18
+          CALL SetNodeS(IV986XXXXXXXXXXXXXXX, HV9BAXXXXXXXXXXXXXX$, BV9BEXXXXXXXXXXXXXX$)
+          IF RTRIM$(BV1AEXXXXX$) = HV9BAXXXXXXXXXXXXXX$ THEN IV9B6XXXXXXXXXXXXXXG = 1
+        NEXT
+        IF IV9B6XXXXXXXXXXXXXXG = 0 THEN GOSUB L6285XXXXXXXXXXXXXX
+      END IF
+    NEXT
+    IF IV9ACXXXXXXXXXXXXXXX = 0 THEN CALL SendColorTx("[Empty]", 12, 3, 1)
+    CALL PausePrompt
+    GOTO L5726XXXXXXXXX
+    L6285XXXXXXXXXXXXXX:
+    CALL SendColorTx(BV1AEXXXXX$ + SPACE$(20 - LEN(BV1AEXXXXX$)) + ";", 15, 0, 0)
+    IV9ACXXXXXXXXXXXXXXX = IV9ACXXXXXXXXXXXXXXX + 1
+    IF INT(IV9ACXXXXXXXXXXXXXXX / 4) = IV9ACXXXXXXXXXXXXXXX / 4 THEN CALL SendColorTx("", 0, 0, 0)
+    RETURN
+    L6372XXXXXXXXXXXXXXX:
+    CALL ShowHdrS("Bribe Inn Keeper")
+    CALL SendColorTx("Who's room does thou wish to break in to;", 7, 0, 0)
+    CALL ReadLineStr(17, "")
+    CALL SendColorTx("", 0, 0, 0)
+    IVA14XXXXXXXXXXXXXX = CalcStatCrc(C09E$)
+    IF IVA14XXXXXXXXXXXXXX = 0 THEN
+      CALL SendColorTx("That adventurer does not exist!", 12, 0, 0)
+      CALL PausePrompt
+    ELSE
+      BV1AEXXXXX$ = C0BD2(IVA14XXXXXXXXXXXXXX)
+      CALL WaitTick(BV1AEXXXXX$, IV182XXXXX, IV184XXXXX, IV212XXXXXXXXXXXXXXXXXXXXXXXXX)
+      BV1AEXXXXX$ = LEFT$(BV1AEXXXXX$, 17)
+      CALL LoadCharRec(BV1AEXXXXX$, IV210XXXXXXXXXXXXXXXXXXXXXXXXX)
+      IV9B6XXXXXXXXXXXXXXG = 0
+      FOR IV636XXXXXXXXXXXXXXXXXXXX = 0 TO C0E18
+        CALL SetNodeS(IV636XXXXXXXXXXXXXXXXXXXX, HV9BAXXXXXXXXXXXXXX$, BV9BEXXXXXXXXXXXXXX$)
+        IF RTRIM$(BV1AEXXXXX$) = HV9BAXXXXXXXXXXXXXX$ THEN IV9B6XXXXXXXXXXXXXXG = 1
+      NEXT
+      IF IV182XXXXX = C1112 AND IV184XXXXX = C1118 AND BV1AEXXXXX$ <> C0BCA$ AND LEFT$(BV1AEXXXXX$, 1) <> "#" AND IV9B6XXXXXXXXXXXXXXG = 0 THEN
+        IF (ReadStat%(VF0.F24, IVA14XXXXXXXXXXXXXX) > 1 OR C05A.F96 = 100 OR C05A.F96 = C108E) AND IV1B8XXXXX <> 5 THEN
+          CALL SendColorTx("The ruler would not be happy if I were to do that!", 12, 0, 0)
+          CALL PausePrompt
+        ELSE
+          V30& = C05A.F217 ^ 2 * 100
+          CALL SendColorTx("For" + STR$(V30&) + "gp, I will give thee the key (Y/n);", 11, 0, 0)
+          CALL ReadKeyMenu
+          IF C09E$ <> "N" THEN
+            IF C01B.F30 < V30& THEN
+              CALL SendColorTx("", 0, 0, 0)
+              CALL SendColorTx("Thou does not have that much!", 12, 0, 0)
+              CALL PausePrompt
+            ELSE
+              C01B.F30 = C01B.F30 - V30&
+              C0BC6$ = BV1AEXXXXX$
+              IF IV1A6XXXXX = 1 THEN CALL AreaNote(RTRIM$(C0BCA$) + " has broken into the room of " + RTRIM$(C0BC6$), CalcStatCrc(DV200X$), 11, IV17EXXXXXX$ + " Inn Keeper", 0)
+              CALL AreaNote(RTRIM$(C0BCA$) + " has broken into thy room", IVA14XXXXXXXXXXXXXX, 11, IV17EXXXXXX$ + " Inn Keeper", 1)
+              CALL RunCombat(9, IVA14XXXXXXXXXXXXXX, 1, "")
+            END IF
+          END IF
+        END IF
+      ELSE
+        CALL SendColorTx("That adventurer is not staying here!", 12, 0, 0)
+        CALL PausePrompt
+      END IF
+    END IF
+    RETURN
+    L69A3XY:
+    CALL ShowHdrS(IV17EXXXXXX$ + " Library")
+    CALL MenuItem("About Arrowbridge II")
+    CALL MenuItem("Bounties")
+    CALL MenuItem("Enemies and Allies")
+    CALL MenuItem("Game Configuration")
+    CALL MenuItem("Instructions")
+    CALL MenuItem("Leave an item for another adventurer")
+    IF C1020 = 1 THEN CALL MenuItem("Network List")
+    CALL MenuItem("Obituary")
+    CALL MenuItem("Post Message")
+    CALL MenuItem("Recent News")
+    IF C1020 = 1 THEN CALL MenuItem("Show Attacks")
+    CALL MenuItem("Top Adventurers")
+    IF C1020 = 1 THEN CALL MenuItem("Vote for Leader")
+    CALL MenuItem("Who is in Arrowbridge")
+    CALL MenuItem("? Help")
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("Which;", 15, 0, 0)
+    CALL ReadKeyMenu
+    IF C09E$ = "N" AND C1020 = 1 THEN
+      CALL NetRankLst
+      GOTO L69A3XY
+    END IF
+    IF C09E$ = "E" THEN
+      CALL Diplomatic(C108E)
+      GOTO L69A3XY
+    END IF
+    IF C09E$ = "O" THEN
+      CALL NewsMenu("death")
+      GOTO L69A3XY
+    END IF
+    IF C09E$ = "I" THEN
+      CALL ViewHelp
+      GOTO L69A3XY
+    END IF
+    IF C09E$ = "R" THEN
+      CALL NewsMenu("daily")
+      GOTO L69A3XY
+    END IF
+    IF C09E$ = "A" THEN
+      CALL ClearScr
+      CALL ViewFile(C0C0C$ + "-whats.new", "", 0, 0)
+      CALL PausePrompt
+      GOTO L69A3XY
+    END IF
+    IF C09E$ = "L" THEN
+      CALL PickItemUi
+      GOTO L69A3XY
+    END IF
+    IF C09E$ = "S" AND C1020 = 1 THEN
+      CALL ShowAttack
+      GOTO L69A3XY
+    END IF
+    IF C09E$ = "T" THEN GOTO L76A
+    IF C09E$ = "G" THEN
+      CALL ShowCfgSet
+      GOTO L69A3XY
+    ELSE
+      IF C09E$ = "W" THEN
+        CALL ShowActv
+        CALL PausePrompt
+        GOTO L69A3XY
+      ELSE
+        IF C09E$ = "P" THEN
+          GOSUB L73A
+          GOTO L69A3XY
+        END IF
+        IF C09E$ = "B" THEN
+          CALL BountyMenu
+          GOTO L69A3XY
+        END IF
+        IF C09E$ = "V" AND C1020 = 1 THEN
+          DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "?"
+          CALL ShowHdrS("Vote for Leader")
+          CALL SendColorTx("The current leader is - ;", 7, 0, 0)
+          IV1B0XXXXXA = FindCharIdx
+          IF IV1B0XXXXXA > 0 THEN
+            BV1AEXXXXX$ = LEFT$(C0BD2(FindCharIdx), 17)
+          ELSE
+            BV1AEXXXXX$ = "none elected"
+          END IF
+          BV1AEXXXXX$ = RTRIM$(BV1AEXXXXX$)
+          CALL SendColorTx(BV1AEXXXXX$, 13, 0, 0)
+          CALL SendColorTx("Thy vote is for       - ;", 7, 0, 0)
+          BV1AEXXXXX$ = RTRIM$(LEFT$(C0BD2(C01B.F162), 17))
+          IF ASC(BV1AEXXXXX$ + CHR$(0)) < 65 THEN
+            BV1AEXXXXX$ = "none"
+            C01B.F162 = 0
+          END IF
+          CALL SendColorTx(BV1AEXXXXX$, 11, 0, 0)
+          CALL SendColorTx("", 0, 0, 0)
+          CALL SendColorTx("Does thou wish to change thy vote (y/N);", 10, 0, 0)
+          CALL ReadKeyMenu
+          IF C09E$ = "Y" THEN
+            DO WHILE DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "?"
+              CALL SendColorTx("Choose candidate;", 11, 0, 0)
+              CALL PickUser(IV20EXXXXXXXXXXXXXXXXXXXXXXXXX, DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$, IV2A, IV182XXXXX, IV184XXXXX, 1, 0)
+            LOOP
+            CALL ShowHdrS("Thy Vote")
+            C01B.F162 = CalcStatCrc(DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$)
+            IF C01B.F162 = 0 THEN DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "[none]"
+            CALL SendColorTx("Thy preference for leader is " + DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$, 11, 0, 0)
+            CALL DrawAnsiBox
+            CALL PausePrompt
+          END IF
+          GOTO L69A3XY
+        ELSE
+          IF C09E$ = "?" THEN
+            CALL ClearScr
+            CALL ViewFile(C0C0C$ + "ab2.txt", "[L]ibrary", 10, 0)
+            CALL PausePrompt
+            GOTO L69A3XY
+          ELSE
+            RETURN
+          END IF
+          END IF
+          END IF
+          END IF
+    L73A:
+    CALL ShowHdrS("Post Message")
+    CALL MenuItem("All adventurers on this system")
+    CALL MenuItem("Individual adventurer")
+    CALL SendColorTx("", 0, 0, 0)
+    IF C1020 = 1 THEN
+      CALL MenuItem("Entire BBS")
+      CALL MenuItem("Universal")
+      CALL SendColorTx("", 0, 0, 0)
+    END IF
+    CALL SendColorTx("Which;", 15, 0, 0)
+    CALL ReadKeyMenu
+    CALL SendColorTx("", 0, 0, 0)
+    SELECT CASE C09E$
+    CASE "I"
+      DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "?"
+      CALL ShowHdrS("Individual Message")
+      DO WHILE DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "?"
+        CALL SendColorTx("Destination adventurer;", 11, 0, 0)
+        CALL PickUser(IV20EXXXXXXXXXXXXXXXXXXXXXXXXX, DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$, IV2A, IV182XXXXX, IV184XXXXX, 0, 1)
+      LOOP
+      IF IV20EXXXXXXXXXXXXXXXXXXXXXXXXX = 0 THEN RETURN
+      IF IV2A = 0 THEN IVBA = CalcStatCrc(DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$)
+    CASE "A"
+      IVBA = 100
+    CASE "E"
+      IF C1020 = 1 THEN
+        CALL ShowHdrS("Send message to which system?")
+        CALL SetRelatns(IV2A, 0)
+        IF IV2A > 0 THEN
+          DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "#ALL"
+        ELSE
+          RETURN
+        END IF
+      ELSE
+        RETURN
+      END IF
+    CASE "U"
+      IF C1020 = 1 THEN
+        DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$ = "#ALL"
+        IV2A = -1
+      ELSE
+        RETURN
+      END IF
+    CASE ELSE
+      RETURN
+    END SELECT
+    FOR IV636XXXXXXXXXXXXXXXXXXXX = 1 TO 20
+      GV1C$(IV636XXXXXXXXXXXXXXXXXXXX) = ""
+    NEXT
+    CALL ClearScr
+    CALL SendColorTx("Enter message on following lines (20 Lines Max, <cr> to end):", 7, 0, 0)
+    IVBB = 0
+    IVBD2 = 0
+    C09E$ = "~"
+    L778S:
+    DO WHILE C09E$ <> "" AND IVBB < 20
+      IVBB = IVBB + 1
+      DVBD6$ = LTRIM$(STR$(IVBB))
+      IF IVBB < 10 THEN DVBD6$ = " " + DVBD6$
+      CALL SendColorTx(DVBD6$ + ":;", 7, 0, 0)
+      CALL ReadLineStr(75, GVBE8$)
+      GV1C$(IVBB) = C09E$
+    LOOP
+30838     CALL SendColorTx("[C]ontinue, [E]dit a line, [L]ist message, [S]ave, [Q]uit;", 10, 80, 0)
+    CALL ReadKeyMenu
+    SELECT CASE C09E$
+    CASE "C"
+      GOSUB L800D
+      IF IVBD2 = 20 THEN
+        CALL SendColorTx("The message is at its maximum length!", 12, 0, 0)
+        GOTO 30838
+      END IF
+      IVBB = IVBD2
+      GOTO L778S
+    CASE "L"
+      CALL ClearScr
+      IVBB = 0
+      GOSUB L800D
+      DO WHILE IVBB < IVBD2
+        IVBB = IVBB + 1
+        DVBD6$ = LTRIM$(STR$(IVBB))
+        IF IVBB < 10 THEN DVBD6$ = " " + DVBD6$
+        CALL SendColorTx(DVBD6$ + ":" + GV1C$(IVBB), 7, IVBB + 1, 1)
+      LOOP
+      GOTO 30838
+    CASE "E"
+      CALL SendColorTx("", 0, 0, 0)
+      GOSUB L800D
+      CALL SendColorTx("Edit which line (1 -" + STR$(IVBD2) + ");", 11, 0, 0)
+      CALL ReadLineStr(2, "")
+      IVC3C = VAL(C09E$)
+      IF IVC3C < 1 OR IVBD2 < IVC3C THEN
+        CALL SendColorTx("That line does not exist!", 12, 0, 0)
+        GOTO 30838
+      END IF
+      IVC4A = IVC3C
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Enter new text on line below:", 11, 0, 0)
+      DVBD6$ = LTRIM$(STR$(IVC4A))
+      IF IVBB < 10 THEN DVBD6$ = " " + DVBD6$
+      CALL SendColorTx(DVBD6$ + ":" + GV1C$(IVC4A), 9, 0, 0)
+      CALL SendColorTx(DVBD6$ + ":" + ";", 7, 0, 0)
+      CALL ReadLineStr(75, "")
+      GV1C$(IVC4A) = C09E$
+      GOTO 30838
+    CASE "Q"
+      CALL SendColorTx("Message Aborted!;", 12, 0, 0)
+    CASE "S"
+      IF LEN(GV1C$(1)) > 0 THEN
+        IF IV2A = 0 THEN
+          CALL PostNote(GV1C$(), IVBA, 15, RTRIM$(C0BCA$))
+        ELSEIF IV2A > 0 THEN
+          CALL PostNetM(GV1C$(), DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$, 15, RTRIM$(C0BCA$), IV2A)
+        ELSEIF IV2A = -1 THEN
+          FOR IV636XXXXXXXXXXXXXXXXXXXX = 1 TO 100
+            IF C0AA$(IV636XXXXXXXXXXXXXXXXXXXX) <> "" THEN CALL PostNetM(GV1C$(), DV2DEXXXXXXXXXXXXXXXXXXXXXXXXE$, 15, RTRIM$(C0BCA$), IV636XXXXXXXXXXXXXXXXXXXX)
+          NEXT
+        END IF
+        CALL SendColorTx("Message Posted;", 13, 0, 0)
+      ELSE
+        CALL SendColorTx("Message Aborted!;", 12, 0, 0)
+      END IF
+    CASE ELSE
+      CALL SendColorTx("", 0, 0, 0)
+      GOTO 30838
+    END SELECT
+    CALL PausePrompt
+    RETURN
+    L800D:
+    FOR IV636XXXXXXXXXXXXXXXXXXXX = 1 TO 20
+      IF GV1C$(IV636XXXXXXXXXXXXXXXXXXXX) <> "" THEN IVBD2 = IV636XXXXXXXXXXXXXXXXXXXX
+    NEXT
+    RETURN
+    L76A:
+    CALL ClearScr
+    CALL SendColorTx("  #  ADVENTURER            EXPERIENCE      TYPE           LAST PLAYED", 15, 1, 1)
+    CALL SendColorTx(C09H, 2, 2, 1)
+    OPEN C0C0C$ + "topchars.abr" FOR INPUT SHARED AS #2
+    FOR IV636XXXXXXXXXXXXXXXXXXXX = 1 TO 20
+      FV3D8XXXXXXXXI$ = STR$(IV636XXXXXXXXXXXXXXXXXXXX)
+      IF IV636XXXXXXXXXXXXXXXXXXXX < 10 THEN FV3D8XXXXXXXXI$ = " " + FV3D8XXXXXXXXI$
+      CALL SendColorTx(FV3D8XXXXXXXXI$, 15, IV636XXXXXXXXXXXXXXXXXXXX + 2, 1)
+      LINE INPUT #2, BV1AEXXXXX$
+      CALL SendColorTx(BV1AEXXXXX$, 14, IV636XXXXXXXXXXXXXXXXXXXX + 2, 6)
+      LINE INPUT #2, BV1AEXXXXX$
+      CALL SendColorTx(LTRIM$(BV1AEXXXXX$), 12, IV636XXXXXXXXXXXXXXXXXXXX + 2, 28)
+      LINE INPUT #2, BV1AEXXXXX$
+      CALL SendColorTx(BV1AEXXXXX$, 13, IV636XXXXXXXXXXXXXXXXXXXX + 2, 44)
+      LINE INPUT #2, C09E$
+      CALL FormatDateS
+      CALL SendColorTx(C09E$, 7, IV636XXXXXXXXXXXXXXXXXXXX + 2, 59)
+    NEXT
+    CLOSE #2
+    CALL PausePrompt
+    GOTO L69A3XY
+    L832CXXXXXXXXL:
+    CALL ShowHdrS("The Wizard's Portal")
+    CALL SendBeep("portal.ans")
+    CALL SendColorTx("Thou enter a small room with candles placed in a hexagon on the floor", 7, 16, 1)
+    CALL DelaySecond(4)
+    CALL SendColorTx("Suddenly, a vision of the wizard Merxon appears before thy eyes....", 3, 17, 1)
+    CALL DelaySecond(2)
+    CALL SendBeep("wizhead.ans")
+    CALL DelaySecond(3)
+    CALL SendColorTx("Welcome, " + C0EAE$(1), 9, 19, 1)
+    IF C0E24(1) < 3 THEN
+      CALL PausePrompt
+      CALL ClearScr
+      CALL ViewFile(C0C0C$ + "intro.txt", "", 0, 0)
+    ELSEIF C0E24(1) > 3 AND (1 AND C01B.F102) = 0 THEN
+      CALL LoadTown(IVD4AXXXXXXXXXX$, IVD4C, IVD4E, 2, 3)
+      CALL SendColorTx("A single Orc Lord is killing locals in ;", 12, 0, 0)
+      CALL SendColorTx(IVD4AXXXXXXXXXX$, 14, 0, 0)
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Travel there at haste and protect the tavern!", 11, 0, 0)
+      C01B.F100 = C01B.F100 OR 1
+    ELSEIF C0E24(1) > 7 AND (C01B.F102 AND 2) = 0 THEN
+      CALL LoadTown(IVD4AXXXXXXXXXX$, IVD4C, IVD4E, 4, 3)
+      CALL SendColorTx("A young daughter has been abducted from a rich Count in ;", 12, 0, 0)
+      CALL SendColorTx(IVD4AXXXXXXXXXX$, 14, 0, 0)
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Travel there and tip the barman for more information.", 11, 0, 0)
+      IF (C01B.F100 AND 2) = 0 THEN C01B.F108 = 0
+      C01B.F100 = C01B.F100 OR 2
+    ELSEIF C0E24(1) > 10 AND (C01B.F102 AND 4) = 0 THEN
+      CALL LoadMissns(IVD4AXXXXXXXXXX$, 1)
+      CALL SendColorTx("Deamons are slaying children as they walk through the", 12, 0, 0)
+      CALL SendColorTx("woods near ;", 12, 0, 0)
+      CALL SendColorTx(IVD4AXXXXXXXXXX$, 14, 0, 0)
+      CALL SendColorTx("Travel there at once and slay the evil entities.", 11, 0, 0)
+      C01B.F100 = C01B.F100 OR 4
+    ELSEIF C0E24(1) > 11 AND (C01B.F102 AND 8) = 0 THEN
+      CALL LoadMissns(IVD4AXXXXXXXXXX$, 2)
+      CALL SendColorTx("A King Ifrit is killing helpless farmers in the lava fields", 12, 0, 0)
+      CALL SendColorTx("near ;", 12, 0, 0)
+      CALL SendColorTx(IVD4AXXXXXXXXXX$, 14, 0, 0)
+      CALL SendColorTx("Travel there at once and destroy him.", 11, 0, 0)
+      C01B.F100 = C01B.F100 OR 8
+    ELSEIF C0E24(1) > 12 AND (C01B.F102 AND 32) = 0 THEN
+      CALL LoadTown(IVD4AXXXXXXXXXX$, IVD4C, IVD4E, 32, 3)
+      CALL SendColorTx("A prized artifact has been stolen from ;", 12, 0, 0)
+      CALL SendColorTx(IVD4AXXXXXXXXXX$, 14, 0, 0)
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Travel there and tip the barman for more information.", 11, 0, 0)
+      IF (C01B.F100 AND 32) = 0 THEN C01B.F108 = 0
+      C01B.F100 = C01B.F100 OR 32
+    ELSEIF C0E24(1) > 13 AND (C01B.F102 AND 16) = 0 THEN
+      CALL LoadMissns(IVD4AXXXXXXXXXX$, 3)
+      CALL SendColorTx("Rare Black Krakens are reported to be devouring armies in", 12, 0, 0)
+      CALL SendColorTx("the swamp near ;", 12, 0, 0)
+      CALL SendColorTx(IVD4AXXXXXXXXXX$, 14, 0, 0)
+      CALL SendColorTx("Travel there at once and put a stop to their feast.", 11, 0, 0)
+      C01B.F100 = C01B.F100 OR 16
+    ELSEIF C0E24(1) > 13 AND C0F38&(1) > 88324 AND (C01B.F102 AND 64) = 0 THEN
+      CALL LoadMissns(IVD4AXXXXXXXXXX$, 4)
+      CALL SendColorTx("Golden dragons are destroying shipping in the seas", 12, 0, 0)
+      CALL SendColorTx("near ;", 12, 0, 0)
+      CALL SendColorTx(IVD4AXXXXXXXXXX$, 14, 0, 0)
+      CALL SendColorTx("Travel there at once and slay the beasts.", 11, 0, 0)
+      C01B.F100 = C01B.F100 OR 64
+    ELSEIF C0E24(1) > 13 AND C0F38&(1) > 111023 AND (C01B.F102 AND 128) = 0 THEN
+      CALL LoadMissns(IVD4AXXXXXXXXXX$, 5)
+      CALL SendColorTx("The Black Orcs have constructed a major fortress in the hills", 12, 0, 0)
+      CALL SendColorTx("near ;", 12, 0, 0)
+      CALL SendColorTx(IVD4AXXXXXXXXXX$, 14, 0, 0)
+      CALL SendColorTx("Travel there at once and destroy it with thy army.", 11, 0, 0)
+      C01B.F100 = C01B.F100 OR 128
+    ELSEIF C0E24(1) > 13 AND C0F38&(1) > 137002 AND (C01B.F102 AND 512) = 0 THEN
+      IF C01B.F108 = 15 THEN
+        CALL SendColorTx("Well done, " + C0EAE$(1), 10, 0, 0)
+        CALL SendColorTx("For your efforts, I have crafted this Power Sword+4 for any member", 11, 0, 0)
+        CALL SendColorTx("of thy party to wield.  May it slice though all evil with ease.", 11, 0, 0)
+        C01B.F102 = C01B.F102 OR 512
+        CALL AdjustInvQt(C01B.F432, 62, 1)
+        CALL DrawAnsiBox
+      ELSE
+        CALL SendColorTx("Go and find me the eye of a Mud Golem, the tongue of a Salamander,", 12, 0, 0)
+        CALL SendColorTx("a feather of a Griffon and the tooth of a Shark.", 12, 0, 0)
+        CALL SendColorTx("Return with these ingredients and a new weapon I will make for thee.", 11, 0, 0)
+        IF (C01B.F100 AND 512) = 0 THEN C01B.F108 = 0
+        C01B.F100 = C01B.F100 OR 512
+      END IF
+    ELSEIF C0E24(1) > 13 AND C0F38&(1) > 160410 AND (C01B.F102 AND 256) = 0 THEN
+      CALL LoadMissns(IVD4AXXXXXXXXXX$, 6)
+      CALL SendColorTx("The Abyss, the home of the Moonstone, has opened up in the hills", 12, 0, 0)
+      CALL SendColorTx("near ;", 12, 0, 0)
+      CALL SendColorTx(RTRIM$(IVD4AXXXXXXXXXX$) + ";", 14, 0, 0)
+      CALL SendColorTx(".  Be sure to take a Wizard or Cleric with thee...", 12, 0, 0)
+      CALL SendColorTx("Travel there at once and claim the key to Zombre's fortress.", 11, 0, 0)
+      C01B.F100 = C01B.F100 OR 256
+    ELSEIF (C01B.F102 AND 256) > 0 AND C01B.F146 = 0 THEN
+      CALL SendColorTx("Thou now hast the magical key to Zombre's Fortress :-", 12, 0, 0)
+      CALL SendColorTx("the mystical Moonstone!", 14, 0, 0)
+      CALL SendColorTx("Travel to Zombre's fortress and slay him for the good of the people.", 11, 0, 0)
+    ELSEIF C01B.F146 > 0 THEN
+      CALL SendColorTx("Thou has slain Zombre Bryan!  Thou art a truly great adventurer.", 13, 0, 0)
+      CALL SendColorTx("Thy work is done.  Thou must now go and rule thy dominion.", 13, 0, 0)
+    ELSE
+      CALL SendColorTx("There is little I can get thee to do for me.", 14, 0, 0)
+      CALL SendColorTx("Come and visit me when thou has more experience.", 14, 0, 0)
+    END IF
+    CALL PausePrompt
+    RETURN
+    L97C8XXXXXXXXY:
+    CALL ShowHdrS("BUY ARMY")
+    CALL ShowGoldAmt
+    IF C0E24(1) < 9 THEN
+      CALL SendColorTx("Thou must be level 9 to have an army", 12, 0, 0)
+      CALL PausePrompt
+      RETURN
+    END IF
+    CALL MenuItem("Guards")
+    CALL MenuItem("Knights")
+    CALL MenuItem("Bowmen")
+    CALL MenuItem("* Catapults")
+    CALL SendColorTx("", 0, 0, 0)
+    CALL MenuItem("? Help")
+    CALL SendColorTx("100gp", 14, 5, 16)
+    CALL SendColorTx("500gp", 14, 6, 16)
+    CALL SendColorTx("450gp", 14, 7, 16)
+    CALL SendColorTx("20000gp", 14, 8, 16)
+    CALL SendColorTx("Which;", 10, 12, 1)
+    CALL ReadKeyMenu
+    SELECT CASE C09E$
+    CASE "G"
+      V30& = 100
+      BV1016XXXXXXXXXX$ = "Guards"
+    CASE "K"
+      V30& = 500
+      BV1016XXXXXXXXXX$ = "Knights"
+    CASE "B"
+      V30& = 450
+      BV1016XXXXXXXXXX$ = "Bowmen"
+    CASE "*"
+      V30& = 20000
+      BV1016XXXXXXXXXX$ = "Catapults"
+    CASE "?"
+      CALL ClearScr
+      CALL ViewFile(C0C0C$ + "ab2.txt", "Building Armies", 10, 0)
+      CALL PausePrompt
+      GOTO L97C8XXXXXXXXY
+    CASE ELSE
+      RETURN
+    END SELECT
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("Thou can afford" + STR$(C01B.F30 \ V30&) + " " + BV1016XXXXXXXXXX$, 13, 0, 0)
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("Purchase how many " + BV1016XXXXXXXXXX$ + ";", 11, 0, 0)
+    CALL ReadLineStr(6, "")
+    C1128! = VAL(C09E$)
+    V2C& = C1128!
+    V2C& = V2C& * V30&
+    IF V2C& > C01B.F30 OR V2C& < 1 THEN
+      CALL NoFundsM
+      RETURN
+    END IF
+    C01B.F30 = C01B.F30 - V2C&
+    SELECT CASE V30&
+    CASE 100
+      C01B.F38 = C01B.F38 + C1128!
+    CASE 500
+      C01B.F42 = C01B.F42 + C1128!
+    CASE 450
+      C01B.F46 = C01B.F46 + C1128!
+    CASE 20000
+      C01B.F50 = C01B.F50 + C1128!
+    END SELECT
+    CALL DrawAnsiBox
+    CALL SendColorTx("", 0, 0, 0)
+    CALL SendColorTx("I trust they will serve thee well", 15, 0, 0)
+    CALL PausePrompt
+    GOTO L97C8XXXXXXXXY
+    L9FCBXXXXXXXXXXXXXXXXXXXXXXXXXR:
+    CALL ShowHdrS("DROP CHARACTER")
+    IV7C6XXXXXXXXXXXXXXX = PickYesNoCh
+    IF 1 > C0E52(IV7C6XXXXXXXXXXXXXXX) THEN
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Thou cannot drop a dead player", 28, 0, 0)
+      CALL PausePrompt
+    ELSEIF IV7C6XXXXXXXXXXXXXXX = 1 THEN
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Thou cannot drop thy main player", 28, 0, 0)
+      CALL PausePrompt
+    ELSE
+      CALL SendColorTx("", 0, 0, 0)
+      CALL SendColorTx("Art thou sure thou wants to drop " + C0EAE$(IV7C6XXXXXXXXXXXXXXX) + " <y/N>;", 12, 0, 0)
+      CALL ReadKeyMenu
+      IF C09E$ = "Y" THEN
+        SELECT CASE C0F0A(IV7C6XXXXXXXXXXXXXXX)
+        CASE 1
+          C01B.F396 = C0E24(IV7C6XXXXXXXXXXXXXXX)
+          C01B.F398 = C0F38&(IV7C6XXXXXXXXXXXXXXX)
+        CASE 2
+          C01B.F402 = C0E24(IV7C6XXXXXXXXXXXXXXX)
+          C01B.F404 = C0F38&(IV7C6XXXXXXXXXXXXXXX)
+        CASE 3
+          C01B.F408 = C0E24(IV7C6XXXXXXXXXXXXXXX)
+          C01B.F410 = C0F38&(IV7C6XXXXXXXXXXXXXXX)
+        CASE 4
+          C01B.F414 = C0E24(IV7C6XXXXXXXXXXXXXXX)
+          C01B.F416 = C0F38&(IV7C6XXXXXXXXXXXXXXX)
+        CASE 5
+          C01B.F420 = C0E24(IV7C6XXXXXXXXXXXXXXX)
+          C01B.F422 = C0F38&(IV7C6XXXXXXXXXXXXXXX)
+        CASE 6
+          C01B.F426 = C0E24(IV7C6XXXXXXXXXXXXXXX)
+          C01B.F428 = C0F38&(IV7C6XXXXXXXXXXXXXXX)
+        END SELECT
+        CALL SendColorTx("", 0, 0, 0)
+        CALL SendColorTx(C0EAE$(IV7C6XXXXXXXXXXXXXXX) + " says " + CHR$(34) + "I will wait where thou found me." + CHR$(34), 14, 0, 0)
+        C0EAE$(IV7C6XXXXXXXXXXXXXXX) = CHR$(0)
+        C0E52(IV7C6XXXXXXXXXXXXXXX) = 0
+        C0E80(IV7C6XXXXXXXXXXXXXXX) = 0
+        C0F0A(IV7C6XXXXXXXXXXXXXXX) = 0
+        CALL AdjustInvQt(C01B.F432, C0F66(IV7C6XXXXXXXXXXXXXXX), 1)
+        CALL AdjustInvQt(C01B.F432, C0F94(IV7C6XXXXXXXXXXXXXXX), 1)
+        CALL AdjustInvQt(C01B.F432, C0FC2(IV7C6XXXXXXXXXXXXXXX), 1)
+        CALL AdjustInvQt(C01B.F432, C0FF0(IV7C6XXXXXXXXXXXXXXX), 1)
+        C0F66(IV7C6XXXXXXXXXXXXXXX) = 0
+        C0F94(IV7C6XXXXXXXXXXXXXXX) = 0
+        C0FC2(IV7C6XXXXXXXXXXXXXXX) = 0
+        C0FF0(IV7C6XXXXXXXXXXXXXXX) = 0
+        CALL DrawAnsiBox
+        CALL PausePrompt
+      END IF
+    END IF
+    RETURN
+    LA743XXXXXXXXX:
+    EV3D0$ = ""
+    IF (IV18A AND 2) = 2 AND (C01B.F100 AND 1) = 1 AND (C01B.F102 AND 1) = 0 THEN CALL RunCombat(2, 1, 0, "Orc Lord")
+    IF (IV18A AND 4) = 4 AND (C01B.F100 AND 2) = 2 AND (C01B.F102 AND 2) = 0 THEN CALL LoadTown(IA$, IVD4C, IVD4E, 8, 3): EV3D0$ = "A holy man was seen with a young girl, and he mentioned " + IA$: C01B.F108 = 1
+    IF (IV18A AND 8) = 8 AND (C01B.F100 AND 2) = 2 AND (C01B.F102 AND 2) = 0 AND C01B.F108 >= 1 THEN CALL LoadTown(IA$, IVD4C, IVD4E, 16, 3): EV3D0$ = "I overheard a godly man mumbling something about visiting " + IA$: C01B.F108 = 2
+    IF (IV18A AND 16) = 16 AND (C01B.F100 AND 2) = 2 AND (C01B.F102 AND 2) = 0 AND C01B.F108 = 2 THEN CALL RunCombat(2, 2, 0, "Evil Priest")
+    IF (IV18A AND 32) = 32 AND (C01B.F100 AND 32) = 32 AND (C01B.F102 AND 32) = 0 THEN CALL LoadTown(IA$, IVD4C, IVD4E, 64, 3): EV3D0$ = "A Warlock has stolen a magic sword, and was last seen in " + IA$: C01B.F108 = 1
+LQUESTMAGICMANSWORD: IF (IV18A AND 64) = 64 AND (C01B.F100 AND 32) = 32 AND (C01B.F102 AND 32) = 0 AND C01B.F108 >= 1 THEN CALL LoadTown(IA$, IVD4C, IVD4E, 128, 3): EV3D0$ = "A magic man with a mighty sword asked of " + IA$: C01B.F108 = 2
+39001 IF (IV18A AND 128) = 128 AND (C01B.F100 AND 32) = 32 AND (C01B.F102 AND 32) = 0 AND C01B.F108 >= 2 THEN CALL LoadTown(IA$, IVD4C, IVD4E, 64, 2): EV3D0$ = "A dark figure left here only hours ago.  He was headed towards " + IA$: C01B.F108 = 3
+    IF (IV188XXXXX AND 64) = 64 AND (C01B.F100 AND 32) = 32 AND (C01B.F102 AND 32) = 0 AND C01B.F108 = 3 THEN CALL RunCombat(2, 6, 0, "Warlock")
+    RETURN
+  END IF
+END IF
+END SUB
